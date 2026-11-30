@@ -1,0 +1,114 @@
+[
+  {
+    "repo": "danishcorder/machine-learning-atlas",
+    "commit": "4d84104813e35c880d8d212e1c5ed80c58490d18"
+  },
+  {
+    "repo": "fgnussbaum/ds-ml-interactive-demos",
+    "commit": "25357c7addf2b3285545c2c0fee607697d1ceb30"
+  },
+  {
+    "repo": "michalmaj/interactive-ml-labs",
+    "commit": "37b945a2f9e8e89fcc0a23e66305444abaa0d996"
+  },
+  {
+    "repo": "Kanaries/ml",
+    "commit": "4440bd4a2fb1fa93abd1d7580e4e2c9a4cef62a4"
+  },
+  {
+    "repo": "tensorflow/playground",
+    "commit": "02469bd3751764b20486015d4202b792af5362a6"
+  },
+  {
+    "repo": "poloclub/cnn-explainer",
+    "commit": "d0971f9447ed9806022a3d47587b62394682bc51"
+  },
+  {
+    "repo": "poloclub/transformer-explainer",
+    "commit": "bfe50afba10b9b560b84143ee1107d977defa74f"
+  },
+  {
+    "repo": "poloclub/diffusion-explainer",
+    "commit": "0820016ce908a8e66619b7a1c9369af1498160d6"
+  },
+  {
+    "repo": "YashArote/descent-visualisers",
+    "commit": "b755392f9892909ab31f2ee14003c4a2054c73b1"
+  },
+  {
+    "repo": "microsoft/ML-For-Beginners",
+    "commit": "8e5c0dfffdb56181450363f9ccd880bc69737ae8"
+  },
+  {
+    "repo": "d2l-ai/d2l-zh",
+    "commit": "e6b18ccea71451a55fcd861d7b96fddf2587b09a"
+  },
+  {
+    "repo": "datawhalechina/machine-learning-toy-code",
+    "commit": "9e240b434aa7cf38737c2590527b4d860b2f067c"
+  },
+  {
+    "repo": "eriklindernoren/ML-From-Scratch",
+    "commit": "a2806c6732eee8d27762edd6d864e0c179d8e9e8"
+  },
+  {
+    "repo": "karpathy/micrograd",
+    "commit": "7bc720e951fe422b8f8814aa5aa1b64121d26b4c"
+  },
+  {
+    "repo": "rasbt/LLMs-from-scratch",
+    "commit": "0311973e2c974b9e0223933103dc400c7a536179"
+  },
+  {
+    "repo": "datawhalechina/easy-rl",
+    "commit": "384edfea97870facddc43d7110f2fb398f528cb4"
+  },
+  {
+    "repo": "Open-Deep-ML/DML-OpenProblem",
+    "commit": "04708b485a051316c25b91e4cb9a2ada0ccf7fbf"
+  },
+  {
+    "repo": "datawhalechina/pumpkin-book",
+    "commit": "58add39800dfbef65c93b2226d9a514f4cc9da0e"
+  },
+  {
+    "repo": "danielsobrado/Machine-Learning-Visualized",
+    "commit": "24b78a8277d1e383de5b73feabc798d587ab5801"
+  },
+  {
+    "repo": "mahirmlk/Confluence",
+    "commit": "044dc3b0009b2e88c44e7275a1e14b3040a7070e"
+  },
+  {
+    "repo": "MrZoller/neural-viz",
+    "commit": "da1c97e4c6534b3f4752e27c43f16270fb6e6a87"
+  },
+  {
+    "repo": "wadekarg/RL-interactive-lab",
+    "commit": "cd66c70281daf83f7fe903259f788474ac29ebaf"
+  },
+  {
+    "repo": "Visual-Intelligence-UMN/GNN-101",
+    "commit": "9c46b67e25b63c66dcc35313801817aaea62d6eb"
+  },
+  {
+    "repo": "poloclub/timbertrek",
+    "commit": "e453ac5856738411c4260219513e6f0b274aa786"
+  },
+  {
+    "repo": "PAIR-code/understanding-umap",
+    "commit": "1ff6f3a1aa3c036b7f4153862c5d95186dddb2f4"
+  },
+  {
+    "repo": "distillpub/post--misread-tsne",
+    "commit": "f2492b469bec8aaa7aa83cc828081e14a295414d"
+  },
+  {
+    "repo": "Dod-o/Statistical-Learning-Method_Code",
+    "commit": "1ab72871aa452d99f3e1940b2e58e9a7b48b6db5"
+  },
+  {
+    "repo": "ShangtongZhang/reinforcement-learning-an-introduction",
+    "commit": "96bc203617a70eba6b7784a8f876aaf218b2c914"
+  }
+]

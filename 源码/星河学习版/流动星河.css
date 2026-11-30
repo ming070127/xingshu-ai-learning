@@ -1,0 +1,151 @@
+[data-flow-position] { position: relative; }
+[data-flow-surface] { isolation: isolate; }
+[data-flow-painted] { background-image: none !important; }
+.lab-shell[data-flow-sky]::before { background-image: none !important; }
+
+/* Use the 3D plot's atlas and constellations on the full-size work panels. */
+#courseWorkbench :is(#courseHost,.studio-directory,.studio-lesson) {
+  background-color: #0b1422;
+  background-image:
+    var(--surface-stars),
+    radial-gradient(ellipse 61% 85% at 50% 49%, #0b1422f5 32%, #0b1422eb 63%, #0b142260 100%),
+    var(--galactic-atlas);
+  background-size: 100% min(100%, 740px), 100% 100%, 100% auto;
+  background-position: center top, center, center top;
+  background-repeat: no-repeat, no-repeat, repeat-y;
+  border-color: #8da4c057;
+}
+
+#courseWorkbench :is(.ml-evidence,.ml-task,.ml-metrics,.cr-lab,.studio-chart,.zx-chart) {
+  background-color: #0d1828;
+  background-image:
+    linear-gradient(100deg, #0d182895, #0d1828f0 23% 74%, #0d182878),
+    var(--galactic-atlas);
+  background-size: 100% 100%, cover;
+  background-position: center, center 28%;
+  background-repeat: no-repeat;
+}
+
+.flow-backdrop {
+  position: absolute;
+  inset: 0;
+  z-index: -1;
+  overflow: hidden;
+  border-radius: inherit;
+  pointer-events: none;
+}
+.flow-texture {
+  position: absolute;
+  inset: -6%;
+  transform: scale(.893);
+  pointer-events: none;
+}
+.flow-stardust {
+  display: block;
+  position: absolute;
+  inset: 0;
+  width: 100%;
+  height: 100%;
+  pointer-events: none;
+}
+[data-flow-work-panel] > .flow-backdrop > .flow-stardust {
+  /* Keep long results from allocating a full-document canvas. */
+  height: min(100%, 680px, 100vh);
+}
+
+@media (max-width: 720px) {
+  #courseWorkbench :is(#courseHost,.studio-directory,.studio-lesson) {
+    background-size: 100% min(100%, 650px), 100% 100%, 100% min(100%, 650px);
+  }
+}
+
+html.flow-ready #regressionStudio canvas:is(#regSamples, #regContours, #regLossHistory) {
+  background-image: none;
+  background-color: #0a14234d;
+}
+
+.flow-toggle {
+  flex: 0 0 auto;
+  min-width: 44px;
+  min-height: 38px;
+  white-space: nowrap;
+  color: #b9c8db;
+  font-variant-numeric: tabular-nums;
+}
+.flow-toggle[aria-pressed="true"] { color: #c7e6ff; }
+.flow-toggle:focus-visible { outline: 2px solid #f0d29a; outline-offset: 2px; }
+.flow-toggle-state { padding-inline-start: .35em; font-size: .79em; color: inherit; }
+@media (max-width: 720px) {
+  .flow-toggle { min-height: 44px; padding-inline: 6px; font-size: .77rem; }
+  .flow-toggle-state { font-size: .88em; }
+  .app .topbar { grid-template-columns: 44px minmax(0, 1fr) auto auto; }
+  .app .topbar .flow-toggle { grid-area: 1 / 4; min-height: 40px; }
+  #courseWorkbench .lab-header { grid-template-columns: auto minmax(0, 1fr) auto; }
+}
+
+@media (prefers-reduced-motion: no-preference) {
+  .flow-texture { animation: galaxy-flow-nebula var(--flow-duration, 29s) ease-in-out -8s infinite alternate paused; }
+  html.flow-playing [data-flow-visible] > .flow-backdrop > .flow-texture { animation-play-state: running; }
+
+  [data-flow-work-panel] > .flow-backdrop::after {
+    content: "";
+    position: absolute;
+    inset: 0 -32% auto;
+    height: min(100%, 680px, 100vh);
+    background:
+      radial-gradient(ellipse 26% 16% at 22% 0%, #a0dafa91, #758dff2a 61%, transparent 100%),
+      radial-gradient(ellipse 27% 14% at 76% 100%, #bb96f985, #7d8fff29 62%, transparent 100%);
+    opacity: 0;
+    animation: galaxy-flow-light 22s ease-in-out infinite paused;
+  }
+  html.flow-playing [data-flow-work-panel][data-flow-visible] > .flow-backdrop::after {
+    animation-play-state: running;
+  }
+
+  .lab-plot-wrap[data-flow-surface]::before {
+    animation: galaxy-flow-plot 25s ease-in-out -7s infinite alternate paused;
+  }
+  .panel-cosmos[data-flow-surface]::before {
+    background-size: 118% 116%;
+    animation: galaxy-flow-rim 21s ease-in-out infinite alternate paused;
+  }
+  .panel-cosmos[data-flow-surface] > svg,
+  .galactic-frame[data-flow-surface] :is(.frame-constellation,.frame-star) {
+    animation: galaxy-flow-stars 13s ease-in-out infinite alternate paused;
+  }
+  .panel-cosmos[data-flow-surface] > svg:last-child {
+    rotate: 180deg;
+    transform: none;
+  }
+  html.flow-playing :is(.lab-plot-wrap,.panel-cosmos)[data-flow-visible]::before,
+  html.flow-playing .panel-cosmos[data-flow-visible] > svg,
+  html.flow-playing .galactic-frame[data-flow-visible] :is(.frame-constellation,.frame-star) {
+    animation-play-state: running;
+  }
+}
+
+@keyframes galaxy-flow-light {
+  0%, 100% { transform: translateX(-17%); opacity: 0; }
+  22% { opacity: .66; }
+  55% { opacity: .52; }
+  79% { transform: translateX(17%); opacity: 0; }
+}
+
+@keyframes galaxy-flow-nebula {
+  0% { transform: translate(-2.3%, 1%) scale(.986) rotate(-.65deg); }
+  56% { transform: translate(.6%, -1.65%) scale(.974) rotate(.09deg); }
+  100% { transform: translate(2.2%, .7%) scale(.978) rotate(.7deg); }
+}
+@keyframes galaxy-flow-plot {
+  from { transform: translate(-2%, 1%) rotate(-.8deg) scale(1.08); }
+  to { transform: translate(2%, -1%) rotate(.8deg) scale(1.08); }
+}
+@keyframes galaxy-flow-rim {
+  from { background-position: 26% 65%; }
+  to { background-position: 74% 35%; }
+}
+@keyframes galaxy-flow-stars {
+  0% { translate: -4px 1.5px; opacity: .56; }
+  55% { translate: 1px -2.5px; opacity: .9; }
+  100% { translate: 5px 2px; opacity: .65; }
+}

@@ -1,0 +1,2486 @@
+{
+  "checkedAt": "2026-11-18T12:16:37.289Z",
+  "method": "Node原生HTTP(S)逐URL直连GET；不读取代理配置、不使用代理、不登录；每个URL单次、最多3跳、6秒超时、8并发；仅发送公开URL和固定User-Agent，不发送本地文档内容",
+  "scope": {
+    "graphSources": 49,
+    "labs": 52,
+    "notesRefs": 12,
+    "routeLessons": 27,
+    "uniqueUrls": 88,
+    "originalNodeSourceCoverage": {
+      "total": 141,
+      "withSources": 141,
+      "missingSourceIds": []
+    }
+  },
+  "summary": {
+    "可达": 79,
+    "直连失败，无法核实": 5,
+    "失效404": 1,
+    "其他HTTP状态，需复核": 2,
+    "浏览工具读取成功（未单独直连）": 1,
+    "followupBrowserRecovered": [
+      "Google矩阵分解",
+      "HF生成策略",
+      "Stanford概率复习",
+      "Breiman随机森林",
+      "Springer SVM摘要"
+    ],
+    "confirmed404": 1,
+    "remainingPublisherUnverified": [
+      "https://www.nature.com/articles/nature14236",
+      "https://doi.org/10.1038/nature14236"
+    ]
+  },
+  "entries": [
+    {
+      "url": "https://www.deeplearningbook.org/",
+      "titles": [
+        "Deep Learning（Goodfellow 等）：章节索引",
+        "Deep Learning 教材"
+      ],
+      "uses": [
+        "graph.sources.dl",
+        "labs.activation"
+      ],
+      "network": {
+        "http": 200,
+        "finalUrl": "https://www.deeplearningbook.org/",
+        "pageTitle": "Deep Learning",
+        "milliseconds": 789
+      },
+      "reachability": "可达",
+      "semantic": "页面题名与所列论文/官方文档主题匹配；此结论不是逐句公式审校",
+      "originalNodes": [
+        {
+          "id": "vector",
+          "title": "向量与矩阵"
+        },
+        {
+          "id": "eigen",
+          "title": "特征分解与奇异值分解"
+        },
+        {
+          "id": "derivative",
+          "title": "导数与梯度"
+        },
+        {
+          "id": "prob",
+          "title": "概率与随机变量"
+        },
+        {
+          "id": "bayes",
+          "title": "贝叶斯定理"
+        },
+        {
+          "id": "expect",
+          "title": "期望、方差与协方差"
+        },
+        {
+          "id": "mle",
+          "title": "极大似然与最大后验"
+        },
+        {
+          "id": "entropy",
+          "title": "熵与交叉熵"
+        },
+        {
+          "id": "kl",
+          "title": "KL 散度"
+        },
+        {
+          "id": "gd",
+          "title": "梯度下降"
+        },
+        {
+          "id": "convex",
+          "title": "凸优化与约束"
+        },
+        {
+          "id": "sampling",
+          "title": "采样与蒙特卡洛"
+        },
+        {
+          "id": "supervised",
+          "title": "监督学习"
+        },
+        {
+          "id": "semisup",
+          "title": "半监督学习"
+        },
+        {
+          "id": "loss",
+          "title": "损失函数"
+        },
+        {
+          "id": "regularize",
+          "title": "正则化"
+        },
+        {
+          "id": "generalize",
+          "title": "泛化与偏差—方差"
+        },
+        {
+          "id": "em",
+          "title": "期望最大化"
+        },
+        {
+          "id": "gp",
+          "title": "高斯过程"
+        },
+        {
+          "id": "mlp",
+          "title": "多层感知机"
+        },
+        {
+          "id": "activation",
+          "title": "激活函数"
+        },
+        {
+          "id": "backprop",
+          "title": "反向传播"
+        },
+        {
+          "id": "sgd",
+          "title": "随机梯度下降"
+        },
+        {
+          "id": "momentum",
+          "title": "动量法"
+        },
+        {
+          "id": "dropout",
+          "title": "随机失活"
+        },
+        {
+          "id": "norm",
+          "title": "批归一化与层归一化"
+        },
+        {
+          "id": "cnn",
+          "title": "卷积神经网络"
+        },
+        {
+          "id": "pool",
+          "title": "池化与下采样"
+        },
+        {
+          "id": "rnn",
+          "title": "循环神经网络"
+        },
+        {
+          "id": "lstm",
+          "title": "长短期记忆网络"
+        },
+        {
+          "id": "gru",
+          "title": "门控循环单元"
+        },
+        {
+          "id": "embed",
+          "title": "嵌入表示"
+        },
+        {
+          "id": "transfer",
+          "title": "迁移学习"
+        },
+        {
+          "id": "ae",
+          "title": "自编码器"
+        },
+        {
+          "id": "autoregressive",
+          "title": "自回归建模"
+        },
+        {
+          "id": "flow",
+          "title": "归一化流"
+        },
+        {
+          "id": "vision",
+          "title": "计算机视觉"
+        },
+        {
+          "id": "detection",
+          "title": "目标检测"
+        },
+        {
+          "id": "segmentation",
+          "title": "语义与实例分割"
+        },
+        {
+          "id": "speech",
+          "title": "语音识别与合成"
+        },
+        {
+          "id": "recommend",
+          "title": "推荐系统"
+        },
+        {
+          "id": "matrixfactor",
+          "title": "矩阵分解与协同过滤"
+        },
+        {
+          "id": "augment",
+          "title": "数据增强"
+        },
+        {
+          "id": "earlystop",
+          "title": "早停与学习率调度"
+        },
+        {
+          "id": "robust",
+          "title": "鲁棒性与对抗样本"
+        },
+        {
+          "id": "prune",
+          "title": "剪枝与稀疏化"
+        }
+      ]
+    },
+    {
+      "url": "https://scikit-learn.org/stable/modules/linear_model.html",
+      "titles": [
+        "scikit-learn：线性模型",
+        "scikit-learn 官方说明"
+      ],
+      "uses": [
+        "graph.sources.linear",
+        "labs.regression",
+        "labs.logreg",
+        "labs.lasso"
+      ],
+      "network": {
+        "http": 200,
+        "finalUrl": "https://scikit-learn.org/stable/modules/linear_model.html",
+        "pageTitle": "1.1. Linear Models &#8212; scikit-learn 1.9.1 documentation",
+        "milliseconds": 1764
+      },
+      "reachability": "可达",
+      "semantic": "页面题名与所列论文/官方文档主题匹配；此结论不是逐句公式审校",
+      "originalNodes": [
+        {
+          "id": "regularize",
+          "title": "正则化"
+        },
+        {
+          "id": "features",
+          "title": "特征工程与选择"
+        },
+        {
+          "id": "linreg",
+          "title": "线性回归"
+        },
+        {
+          "id": "ridge",
+          "title": "岭回归"
+        },
+        {
+          "id": "lasso",
+          "title": "Lasso 与 Elastic Net"
+        },
+        {
+          "id": "logreg",
+          "title": "逻辑回归"
+        }
+      ]
+    },
+    {
+      "url": "https://scikit-learn.org/stable/modules/tree.html",
+      "titles": [
+        "scikit-learn：决策树"
+      ],
+      "uses": [
+        "graph.sources.tree",
+        "labs.tree"
+      ],
+      "network": {
+        "http": 200,
+        "finalUrl": "https://scikit-learn.org/stable/modules/tree.html",
+        "pageTitle": "1.10. Decision Trees &#8212; scikit-learn 1.9.1 documentation",
+        "milliseconds": 1145
+      },
+      "reachability": "可达",
+      "semantic": "页面题名与所列论文/官方文档主题匹配；此结论不是逐句公式审校",
+      "originalNodes": [
+        {
+          "id": "tree",
+          "title": "决策树"
+        }
+      ]
+    },
+    {
+      "url": "https://scikit-learn.org/stable/modules/ensemble.html",
+      "titles": [
+        "scikit-learn：集成学习",
+        "scikit-learn 官方说明"
+      ],
+      "uses": [
+        "graph.sources.ensemble",
+        "labs.bagging",
+        "labs.forest",
+        "labs.boost"
+      ],
+      "network": {
+        "http": 200,
+        "finalUrl": "https://scikit-learn.org/stable/modules/ensemble.html",
+        "pageTitle": "1.11. Ensembles: Gradient boosting, random forests, bagging, voting, stacking &#8212; scikit-learn 1.9.1 documentation",
+        "milliseconds": 6433
+      },
+      "reachability": "可达",
+      "semantic": "页面题名与所列论文/官方文档主题匹配；此结论不是逐句公式审校",
+      "originalNodes": [
+        {
+          "id": "bagging",
+          "title": "装袋集成"
+        },
+        {
+          "id": "forest",
+          "title": "随机森林"
+        },
+        {
+          "id": "boost",
+          "title": "梯度提升树"
+        }
+      ]
+    },
+    {
+      "url": "https://xgboost.readthedocs.io/en/stable/tutorials/model.html",
+      "titles": [
+        "XGBoost：提升树原理",
+        "XGBoost 官方原理"
+      ],
+      "uses": [
+        "graph.sources.xgb",
+        "labs.xgb"
+      ],
+      "network": {
+        "http": 200,
+        "finalUrl": "https://xgboost.readthedocs.io/en/stable/tutorials/model.html",
+        "pageTitle": "Introduction to Boosted Trees &mdash; xgboost 3.4.2 documentation",
+        "milliseconds": 1226
+      },
+      "reachability": "可达",
+      "semantic": "页面题名与所列论文/官方文档主题匹配；此结论不是逐句公式审校",
+      "originalNodes": [
+        {
+          "id": "xgb",
+          "title": "XGBoost"
+        }
+      ]
+    },
+    {
+      "url": "https://lightgbm.readthedocs.io/en/stable/Features.html",
+      "titles": [
+        "LightGBM：方法与特性",
+        "LightGBM 官方特性"
+      ],
+      "uses": [
+        "graph.sources.lightgbm",
+        "labs.lightgbm"
+      ],
+      "network": {
+        "http": 200,
+        "finalUrl": "https://lightgbm.readthedocs.io/en/stable/Features.html",
+        "pageTitle": "Features &mdash; LightGBM 4.7.0 documentation",
+        "milliseconds": 1836
+      },
+      "reachability": "可达",
+      "semantic": "页面题名与所列论文/官方文档主题匹配；此结论不是逐句公式审校",
+      "originalNodes": [
+        {
+          "id": "lightgbm",
+          "title": "LightGBM"
+        }
+      ]
+    },
+    {
+      "url": "https://scikit-learn.org/stable/modules/svm.html",
+      "titles": [
+        "scikit-learn：支持向量机",
+        "scikit-learn 官方说明"
+      ],
+      "uses": [
+        "graph.sources.svm",
+        "labs.svm"
+      ],
+      "network": {
+        "http": 200,
+        "finalUrl": "https://scikit-learn.org/stable/modules/svm.html",
+        "pageTitle": "1.4. Support Vector Machines &#8212; scikit-learn 1.9.1 documentation",
+        "milliseconds": 2448
+      },
+      "reachability": "可达",
+      "semantic": "页面题名与所列论文/官方文档主题匹配；此结论不是逐句公式审校",
+      "originalNodes": [
+        {
+          "id": "convex",
+          "title": "凸优化与约束"
+        },
+        {
+          "id": "svm",
+          "title": "支持向量机"
+        },
+        {
+          "id": "kernel",
+          "title": "核方法"
+        }
+      ]
+    },
+    {
+      "url": "https://scikit-learn.org/stable/modules/naive_bayes.html",
+      "titles": [
+        "scikit-learn：朴素贝叶斯",
+        "scikit-learn 官方说明"
+      ],
+      "uses": [
+        "graph.sources.nb",
+        "labs.naivebayes"
+      ],
+      "network": {
+        "http": 200,
+        "finalUrl": "https://scikit-learn.org/stable/modules/naive_bayes.html",
+        "pageTitle": "1.9. Naive Bayes &#8212; scikit-learn 1.9.1 documentation",
+        "milliseconds": 1472
+      },
+      "reachability": "可达",
+      "semantic": "页面题名与所列论文/官方文档主题匹配；此结论不是逐句公式审校",
+      "originalNodes": [
+        {
+          "id": "bayes",
+          "title": "贝叶斯定理"
+        },
+        {
+          "id": "naivebayes",
+          "title": "朴素贝叶斯"
+        }
+      ]
+    },
+    {
+      "url": "https://scikit-learn.org/stable/modules/neighbors.html",
+      "titles": [
+        "scikit-learn：近邻方法"
+      ],
+      "uses": [
+        "graph.sources.knn",
+        "labs.knn"
+      ],
+      "network": {
+        "http": 200,
+        "finalUrl": "https://scikit-learn.org/stable/modules/neighbors.html",
+        "pageTitle": "1.6. Nearest Neighbors &#8212; scikit-learn 1.9.1 documentation",
+        "milliseconds": 1137
+      },
+      "reachability": "可达",
+      "semantic": "页面题名与所列论文/官方文档主题匹配；此结论不是逐句公式审校",
+      "originalNodes": [
+        {
+          "id": "knn",
+          "title": "K 近邻"
+        }
+      ]
+    },
+    {
+      "url": "https://scikit-learn.org/stable/modules/clustering.html",
+      "titles": [
+        "scikit-learn：聚类",
+        "scikit-learn 官方说明"
+      ],
+      "uses": [
+        "graph.sources.cluster",
+        "labs.kmeans",
+        "labs.dbscan",
+        "labs.hierarchical"
+      ],
+      "network": {
+        "http": 200,
+        "finalUrl": "https://scikit-learn.org/stable/modules/clustering.html",
+        "pageTitle": "2.3. Clustering &#8212; scikit-learn 1.9.1 documentation",
+        "milliseconds": 3366
+      },
+      "reachability": "可达",
+      "semantic": "页面题名与所列论文/官方文档主题匹配；此结论不是逐句公式审校",
+      "originalNodes": [
+        {
+          "id": "kmeans",
+          "title": "K-means 聚类"
+        },
+        {
+          "id": "dbscan",
+          "title": "密度聚类"
+        },
+        {
+          "id": "hierarchical",
+          "title": "层次聚类"
+        }
+      ]
+    },
+    {
+      "url": "https://scikit-learn.org/stable/modules/decomposition.html",
+      "titles": [
+        "scikit-learn：矩阵分解与降维",
+        "scikit-learn 官方说明"
+      ],
+      "uses": [
+        "graph.sources.decomp",
+        "labs.pca"
+      ],
+      "network": {
+        "http": 200,
+        "finalUrl": "https://scikit-learn.org/stable/modules/decomposition.html",
+        "pageTitle": "2.5. Decomposing signals in components (matrix factorization problems) &#8212; scikit-learn 1.9.1 documentation",
+        "milliseconds": 1246
+      },
+      "reachability": "可达",
+      "semantic": "页面题名与所列论文/官方文档主题匹配；此结论不是逐句公式审校",
+      "originalNodes": [
+        {
+          "id": "eigen",
+          "title": "特征分解与奇异值分解"
+        },
+        {
+          "id": "pca",
+          "title": "主成分分析"
+        }
+      ]
+    },
+    {
+      "url": "https://scikit-learn.org/stable/unsupervised_learning.html",
+      "titles": [
+        "scikit-learn：无监督学习"
+      ],
+      "uses": [
+        "graph.sources.unsup"
+      ],
+      "network": {
+        "http": 200,
+        "finalUrl": "https://scikit-learn.org/stable/unsupervised_learning.html",
+        "pageTitle": "2. Unsupervised learning &#8212; scikit-learn 1.9.1 documentation",
+        "milliseconds": 582
+      },
+      "reachability": "可达",
+      "semantic": "页面题名与所列论文/官方文档主题匹配；此结论不是逐句公式审校",
+      "originalNodes": [
+        {
+          "id": "unsupervised",
+          "title": "无监督学习"
+        },
+        {
+          "id": "gmm",
+          "title": "高斯混合模型"
+        },
+        {
+          "id": "em",
+          "title": "期望最大化"
+        },
+        {
+          "id": "tsne",
+          "title": "t-SNE"
+        },
+        {
+          "id": "anomaly",
+          "title": "异常检测"
+        }
+      ]
+    },
+    {
+      "url": "https://scikit-learn.org/stable/modules/model_evaluation.html",
+      "titles": [
+        "scikit-learn：评估指标"
+      ],
+      "uses": [
+        "graph.sources.eval"
+      ],
+      "network": {
+        "http": 200,
+        "finalUrl": "https://scikit-learn.org/stable/modules/model_evaluation.html",
+        "pageTitle": "3.4. Metrics and scoring: quantifying the quality of predictions &#8212; scikit-learn 1.9.1 documentation",
+        "milliseconds": 1477
+      },
+      "reachability": "可达",
+      "semantic": "页面题名与所列论文/官方文档主题匹配；此结论不是逐句公式审校",
+      "originalNodes": [
+        {
+          "id": "loss",
+          "title": "损失函数"
+        },
+        {
+          "id": "metrics",
+          "title": "分类与回归指标"
+        },
+        {
+          "id": "calibration",
+          "title": "概率校准"
+        },
+        {
+          "id": "imbalance",
+          "title": "类别不平衡"
+        },
+        {
+          "id": "detection",
+          "title": "目标检测"
+        },
+        {
+          "id": "segmentation",
+          "title": "语义与实例分割"
+        }
+      ]
+    },
+    {
+      "url": "https://scikit-learn.org/stable/modules/cross_validation.html",
+      "titles": [
+        "scikit-learn：交叉验证"
+      ],
+      "uses": [
+        "graph.sources.cv"
+      ],
+      "network": {
+        "http": 200,
+        "finalUrl": "https://scikit-learn.org/stable/modules/cross_validation.html",
+        "pageTitle": "3.1. Cross-validation: evaluating estimator performance &#8212; scikit-learn 1.9.1 documentation",
+        "milliseconds": 1267
+      },
+      "reachability": "可达",
+      "semantic": "页面题名与所列论文/官方文档主题匹配；此结论不是逐句公式审校",
+      "originalNodes": [
+        {
+          "id": "split",
+          "title": "数据划分与交叉验证"
+        },
+        {
+          "id": "hyper",
+          "title": "超参数搜索"
+        }
+      ]
+    },
+    {
+      "url": "https://scikit-learn.org/stable/modules/preprocessing.html",
+      "titles": [
+        "scikit-learn：预处理"
+      ],
+      "uses": [
+        "graph.sources.prep"
+      ],
+      "network": {
+        "http": 200,
+        "finalUrl": "https://scikit-learn.org/stable/modules/preprocessing.html",
+        "pageTitle": "8.3. Preprocessing data &#8212; scikit-learn 1.9.1 documentation",
+        "milliseconds": 4235
+      },
+      "reachability": "可达",
+      "semantic": "页面题名与所列论文/官方文档主题匹配；此结论不是逐句公式审校",
+      "originalNodes": [
+        {
+          "id": "preprocess",
+          "title": "数据清洗与预处理"
+        }
+      ]
+    },
+    {
+      "url": "https://scikit-learn.org/stable/common_pitfalls.html",
+      "titles": [
+        "scikit-learn：常见陷阱"
+      ],
+      "uses": [
+        "graph.sources.pitfall"
+      ],
+      "network": {
+        "http": 200,
+        "finalUrl": "https://scikit-learn.org/stable/common_pitfalls.html",
+        "pageTitle": "12. Common pitfalls and recommended practices &#8212; scikit-learn 1.9.1 documentation",
+        "milliseconds": 4112
+      },
+      "reachability": "可达",
+      "semantic": "页面题名与所列论文/官方文档主题匹配；此结论不是逐句公式审校",
+      "originalNodes": [
+        {
+          "id": "split",
+          "title": "数据划分与交叉验证"
+        },
+        {
+          "id": "leakage",
+          "title": "数据泄漏"
+        },
+        {
+          "id": "preprocess",
+          "title": "数据清洗与预处理"
+        },
+        {
+          "id": "features",
+          "title": "特征工程与选择"
+        },
+        {
+          "id": "imbalance",
+          "title": "类别不平衡"
+        },
+        {
+          "id": "reproduce",
+          "title": "可复现与实验记录"
+        },
+        {
+          "id": "shift",
+          "title": "分布漂移与监测"
+        }
+      ]
+    },
+    {
+      "url": "https://arxiv.org/abs/1706.03762",
+      "titles": [
+        "Attention Is All You Need（2017）",
+        "Attention Is All You Need",
+        "Vaswani 等，2017 · Attention Is All You Need"
+      ],
+      "uses": [
+        "graph.sources.attn",
+        "labs.position",
+        "routes.embed",
+        "routes.position",
+        "routes.attention",
+        "routes.multihead",
+        "routes.causal-mask",
+        "routes.transformer"
+      ],
+      "network": {
+        "http": 200,
+        "finalUrl": "https://arxiv.org/abs/1706.03762",
+        "pageTitle": "[1706.03762] Attention Is All You Need",
+        "milliseconds": 619
+      },
+      "reachability": "可达",
+      "semantic": "页面题名与所列论文/官方文档主题匹配；此结论不是逐句公式审校",
+      "originalNodes": [
+        {
+          "id": "norm",
+          "title": "批归一化与层归一化"
+        },
+        {
+          "id": "attention",
+          "title": "注意力机制"
+        },
+        {
+          "id": "multihead",
+          "title": "多头注意力"
+        },
+        {
+          "id": "position",
+          "title": "位置表示"
+        },
+        {
+          "id": "transformer",
+          "title": "Transformer"
+        },
+        {
+          "id": "embed",
+          "title": "嵌入表示"
+        },
+        {
+          "id": "decoder",
+          "title": "因果解码器语言模型"
+        },
+        {
+          "id": "seq2seq",
+          "title": "编码器—解码器"
+        },
+        {
+          "id": "kv",
+          "title": "KV 缓存"
+        },
+        {
+          "id": "nlp",
+          "title": "自然语言处理"
+        }
+      ]
+    },
+    {
+      "url": "https://arxiv.org/abs/1412.6980",
+      "titles": [
+        "Adam（2014）",
+        "Adam 原论文",
+        "Adam: A Method for Stochastic Optimization"
+      ],
+      "uses": [
+        "graph.sources.adam",
+        "labs.optim",
+        "notes.refs.adam"
+      ],
+      "network": {
+        "http": 200,
+        "finalUrl": "https://arxiv.org/abs/1412.6980",
+        "pageTitle": "[1412.6980] Adam: A Method for Stochastic Optimization",
+        "milliseconds": 510
+      },
+      "reachability": "可达",
+      "semantic": "页面题名与所列论文/官方文档主题匹配；此结论不是逐句公式审校",
+      "originalNodes": [
+        {
+          "id": "adam",
+          "title": "Adam 与 AdamW"
+        }
+      ]
+    },
+    {
+      "url": "https://arxiv.org/abs/1312.6114",
+      "titles": [
+        "Auto-Encoding Variational Bayes（2013）",
+        "Auto-Encoding Variational Bayes"
+      ],
+      "uses": [
+        "graph.sources.vae",
+        "labs.reparameterization",
+        "notes.refs.vae"
+      ],
+      "network": {
+        "http": 200,
+        "finalUrl": "https://arxiv.org/abs/1312.6114",
+        "pageTitle": "[1312.6114] Auto-Encoding Variational Bayes",
+        "milliseconds": 484
+      },
+      "reachability": "可达",
+      "semantic": "页面题名与所列论文/官方文档主题匹配；此结论不是逐句公式审校",
+      "originalNodes": [
+        {
+          "id": "kl",
+          "title": "KL 散度"
+        },
+        {
+          "id": "vae",
+          "title": "变分自编码器"
+        },
+        {
+          "id": "reparam",
+          "title": "重参数化技巧"
+        }
+      ]
+    },
+    {
+      "url": "https://arxiv.org/abs/1406.2661",
+      "titles": [
+        "Generative Adversarial Networks（2014）"
+      ],
+      "uses": [
+        "graph.sources.gan"
+      ],
+      "network": {
+        "http": 200,
+        "finalUrl": "https://arxiv.org/abs/1406.2661",
+        "pageTitle": "[1406.2661] Generative Adversarial Networks",
+        "milliseconds": 398
+      },
+      "reachability": "可达",
+      "semantic": "页面题名与所列论文/官方文档主题匹配；此结论不是逐句公式审校",
+      "originalNodes": [
+        {
+          "id": "gan",
+          "title": "生成对抗网络"
+        }
+      ]
+    },
+    {
+      "url": "https://arxiv.org/abs/2006.11239",
+      "titles": [
+        "Denoising Diffusion Probabilistic Models（2020）",
+        "DDPM 原论文"
+      ],
+      "uses": [
+        "graph.sources.diffusion",
+        "labs.diffusion"
+      ],
+      "network": {
+        "http": 200,
+        "finalUrl": "https://arxiv.org/abs/2006.11239",
+        "pageTitle": "[2006.11239] Denoising Diffusion Probabilistic Models",
+        "milliseconds": 501
+      },
+      "reachability": "可达",
+      "semantic": "页面题名与所列论文/官方文档主题匹配；此结论不是逐句公式审校",
+      "originalNodes": [
+        {
+          "id": "diffusion",
+          "title": "扩散模型"
+        }
+      ]
+    },
+    {
+      "url": "https://arxiv.org/abs/2002.05709",
+      "titles": [
+        "SimCLR（2020）"
+      ],
+      "uses": [
+        "graph.sources.contrast"
+      ],
+      "network": {
+        "http": 200,
+        "finalUrl": "https://arxiv.org/abs/2002.05709",
+        "pageTitle": "[2002.05709] A Simple Framework for Contrastive Learning of Visual Representations",
+        "milliseconds": 416
+      },
+      "reachability": "可达",
+      "semantic": "页面题名与所列论文/官方文档主题匹配；此结论不是逐句公式审校",
+      "originalNodes": [
+        {
+          "id": "selfsup",
+          "title": "自监督学习"
+        },
+        {
+          "id": "contrast",
+          "title": "对比学习"
+        },
+        {
+          "id": "augment",
+          "title": "数据增强"
+        }
+      ]
+    },
+    {
+      "url": "https://spinningup.openai.com/en/latest/spinningup/rl_intro.html",
+      "titles": [
+        "Spinning Up：强化学习核心概念"
+      ],
+      "uses": [
+        "graph.sources.rl"
+      ],
+      "network": {
+        "http": 200,
+        "finalUrl": "https://spinningup.openai.com/en/latest/spinningup/rl_intro.html",
+        "pageTitle": "Part 1: Key Concepts in RL &mdash; Spinning Up documentation",
+        "milliseconds": 2962
+      },
+      "reachability": "可达",
+      "semantic": "页面题名与所列论文/官方文档主题匹配；此结论不是逐句公式审校",
+      "originalNodes": [
+        {
+          "id": "sampling",
+          "title": "采样与蒙特卡洛"
+        },
+        {
+          "id": "mdp",
+          "title": "马尔可夫决策过程"
+        },
+        {
+          "id": "value",
+          "title": "价值函数与贝尔曼方程"
+        },
+        {
+          "id": "dp",
+          "title": "动态规划与价值迭代"
+        },
+        {
+          "id": "td",
+          "title": "时序差分学习"
+        },
+        {
+          "id": "qlearn",
+          "title": "Q-learning"
+        },
+        {
+          "id": "sarsa",
+          "title": "SARSA"
+        },
+        {
+          "id": "explore",
+          "title": "探索与利用"
+        },
+        {
+          "id": "modelrl",
+          "title": "基于模型的强化学习"
+        }
+      ]
+    },
+    {
+      "url": "https://spinningup.openai.com/en/latest/",
+      "titles": [
+        "Spinning Up：算法文档"
+      ],
+      "uses": [
+        "graph.sources.rlalg"
+      ],
+      "network": {
+        "http": 200,
+        "finalUrl": "https://spinningup.openai.com/en/latest/",
+        "pageTitle": "Welcome to Spinning Up in Deep RL! &mdash; Spinning Up documentation",
+        "milliseconds": 3115
+      },
+      "reachability": "可达",
+      "semantic": "页面题名与所列论文/官方文档主题匹配；此结论不是逐句公式审校",
+      "originalNodes": [
+        {
+          "id": "dqn",
+          "title": "深度 Q 网络"
+        },
+        {
+          "id": "pg",
+          "title": "策略梯度"
+        },
+        {
+          "id": "ac",
+          "title": "Actor–Critic"
+        },
+        {
+          "id": "sac",
+          "title": "软 Actor–Critic"
+        }
+      ]
+    },
+    {
+      "url": "https://arxiv.org/abs/1707.06347",
+      "titles": [
+        "Proximal Policy Optimization（2017）"
+      ],
+      "uses": [
+        "graph.sources.ppo"
+      ],
+      "network": {
+        "http": 200,
+        "finalUrl": "https://arxiv.org/abs/1707.06347",
+        "pageTitle": "[1707.06347] Proximal Policy Optimization Algorithms",
+        "milliseconds": 362
+      },
+      "reachability": "可达",
+      "semantic": "页面题名与所列论文/官方文档主题匹配；此结论不是逐句公式审校",
+      "originalNodes": [
+        {
+          "id": "ppo",
+          "title": "近端策略优化"
+        }
+      ]
+    },
+    {
+      "url": "https://arxiv.org/abs/2005.11401",
+      "titles": [
+        "Retrieval-Augmented Generation（2020）",
+        "Lewis 等，2020 · Retrieval-Augmented Generation"
+      ],
+      "uses": [
+        "graph.sources.rag",
+        "routes.rag",
+        "routes.qa-project"
+      ],
+      "network": {
+        "http": 200,
+        "finalUrl": "https://arxiv.org/abs/2005.11401",
+        "pageTitle": "[2005.11401] Retrieval-Augmented Generation for Knowledge-Intensive NLP Tasks",
+        "milliseconds": 365
+      },
+      "reachability": "可达",
+      "semantic": "页面题名与所列论文/官方文档主题匹配；此结论不是逐句公式审校",
+      "originalNodes": [
+        {
+          "id": "rag",
+          "title": "检索增强生成"
+        },
+        {
+          "id": "retrieval",
+          "title": "稀疏与稠密检索"
+        },
+        {
+          "id": "rerank",
+          "title": "重排"
+        },
+        {
+          "id": "llmeval",
+          "title": "语言模型评估与幻觉"
+        }
+      ]
+    },
+    {
+      "url": "https://arxiv.org/abs/1810.04805",
+      "titles": [
+        "BERT（2018）"
+      ],
+      "uses": [
+        "graph.sources.bert"
+      ],
+      "network": {
+        "http": 200,
+        "finalUrl": "https://arxiv.org/abs/1810.04805",
+        "pageTitle": "[1810.04805] BERT: Pre-training of Deep Bidirectional Transformers for Language Understanding",
+        "milliseconds": 312
+      },
+      "reachability": "可达",
+      "semantic": "页面题名与所列论文/官方文档主题匹配；此结论不是逐句公式审校",
+      "originalNodes": [
+        {
+          "id": "selfsup",
+          "title": "自监督学习"
+        },
+        {
+          "id": "masked",
+          "title": "掩码建模"
+        },
+        {
+          "id": "pretrain",
+          "title": "语言模型预训练"
+        },
+        {
+          "id": "bert",
+          "title": "BERT 与编码器模型"
+        },
+        {
+          "id": "nlp",
+          "title": "自然语言处理"
+        }
+      ]
+    },
+    {
+      "url": "https://arxiv.org/abs/2106.09685",
+      "titles": [
+        "LoRA（2021）",
+        "LoRA 原论文",
+        "Hu 等，2021 · LoRA"
+      ],
+      "uses": [
+        "graph.sources.lora",
+        "labs.lora",
+        "routes.lora"
+      ],
+      "network": {
+        "http": 200,
+        "finalUrl": "https://arxiv.org/abs/2106.09685",
+        "pageTitle": "[2106.09685] LoRA: Low-Rank Adaptation of Large Language Models",
+        "milliseconds": 445
+      },
+      "reachability": "可达",
+      "semantic": "页面题名与所列论文/官方文档主题匹配；此结论不是逐句公式审校",
+      "originalNodes": [
+        {
+          "id": "lora",
+          "title": "低秩适配"
+        }
+      ]
+    },
+    {
+      "url": "https://arxiv.org/abs/2305.18290",
+      "titles": [
+        "Direct Preference Optimization（2023）",
+        "Rafailov 等，2023 · Direct Preference Optimization"
+      ],
+      "uses": [
+        "graph.sources.dpo",
+        "routes.dpo"
+      ],
+      "network": {
+        "http": 200,
+        "finalUrl": "https://arxiv.org/abs/2305.18290",
+        "pageTitle": "[2305.18290] Direct Preference Optimization: Your Language Model is Secretly a Reward Model",
+        "milliseconds": 596
+      },
+      "reachability": "可达",
+      "semantic": "页面题名与所列论文/官方文档主题匹配；此结论不是逐句公式审校",
+      "originalNodes": [
+        {
+          "id": "dpo",
+          "title": "直接偏好优化"
+        }
+      ]
+    },
+    {
+      "url": "https://arxiv.org/abs/2103.00020",
+      "titles": [
+        "CLIP（2021）"
+      ],
+      "uses": [
+        "graph.sources.clip"
+      ],
+      "network": {
+        "http": 200,
+        "finalUrl": "https://arxiv.org/abs/2103.00020",
+        "pageTitle": "[2103.00020] Learning Transferable Visual Models From Natural Language Supervision",
+        "milliseconds": 2337
+      },
+      "reachability": "可达",
+      "semantic": "页面题名与所列论文/官方文档主题匹配；此结论不是逐句公式审校",
+      "originalNodes": [
+        {
+          "id": "multimodal",
+          "title": "多模态学习"
+        },
+        {
+          "id": "clip",
+          "title": "图文对比预训练"
+        }
+      ]
+    },
+    {
+      "url": "https://arxiv.org/abs/1609.02907",
+      "titles": [
+        "Graph Convolutional Networks（2016）",
+        "GCN 原论文"
+      ],
+      "uses": [
+        "graph.sources.gcn",
+        "labs.gcn"
+      ],
+      "network": {
+        "http": 200,
+        "finalUrl": "https://arxiv.org/abs/1609.02907",
+        "pageTitle": "[1609.02907] Semi-Supervised Classification with Graph Convolutional Networks",
+        "milliseconds": 934
+      },
+      "reachability": "可达",
+      "semantic": "页面题名与所列论文/官方文档主题匹配；此结论不是逐句公式审校",
+      "originalNodes": [
+        {
+          "id": "graph",
+          "title": "图表示学习"
+        },
+        {
+          "id": "gcn",
+          "title": "图卷积网络"
+        }
+      ]
+    },
+    {
+      "url": "https://arxiv.org/abs/1705.07874",
+      "titles": [
+        "SHAP（2017）"
+      ],
+      "uses": [
+        "graph.sources.shap"
+      ],
+      "network": {
+        "http": 200,
+        "finalUrl": "https://arxiv.org/abs/1705.07874",
+        "pageTitle": "[1705.07874] A Unified Approach to Interpreting Model Predictions",
+        "milliseconds": 1005
+      },
+      "reachability": "可达",
+      "semantic": "页面题名与所列论文/官方文档主题匹配；此结论不是逐句公式审校",
+      "originalNodes": [
+        {
+          "id": "shap",
+          "title": "SHAP 特征归因"
+        }
+      ]
+    },
+    {
+      "url": "https://arxiv.org/abs/1606.03490",
+      "titles": [
+        "The Mythos of Model Interpretability（2016）"
+      ],
+      "uses": [
+        "graph.sources.interpret"
+      ],
+      "network": {
+        "http": 200,
+        "finalUrl": "https://arxiv.org/abs/1606.03490",
+        "pageTitle": "[1606.03490] The Mythos of Model Interpretability",
+        "milliseconds": 1504
+      },
+      "reachability": "可达",
+      "semantic": "页面题名与所列论文/官方文档主题匹配；此结论不是逐句公式审校",
+      "originalNodes": [
+        {
+          "id": "interpret",
+          "title": "可解释性与特征归因"
+        }
+      ]
+    },
+    {
+      "url": "https://arxiv.org/abs/1607.00133",
+      "titles": [
+        "Deep Learning with Differential Privacy（2016）"
+      ],
+      "uses": [
+        "graph.sources.dp"
+      ],
+      "network": {
+        "http": 200,
+        "finalUrl": "https://arxiv.org/abs/1607.00133",
+        "pageTitle": "[1607.00133] Deep Learning with Differential Privacy",
+        "milliseconds": 1382
+      },
+      "reachability": "可达",
+      "semantic": "页面题名与所列论文/官方文档主题匹配；此结论不是逐句公式审校",
+      "originalNodes": [
+        {
+          "id": "privacy",
+          "title": "隐私与差分隐私"
+        }
+      ]
+    },
+    {
+      "url": "https://arxiv.org/abs/1610.02413",
+      "titles": [
+        "Equality of Opportunity in Supervised Learning（2016）"
+      ],
+      "uses": [
+        "graph.sources.fair"
+      ],
+      "network": {
+        "http": 200,
+        "finalUrl": "https://arxiv.org/abs/1610.02413",
+        "pageTitle": "[1610.02413] Equality of Opportunity in Supervised Learning",
+        "milliseconds": 345
+      },
+      "reachability": "可达",
+      "semantic": "页面题名与所列论文/官方文档主题匹配；此结论不是逐句公式审校",
+      "originalNodes": [
+        {
+          "id": "fair",
+          "title": "公平性与群体评估"
+        }
+      ]
+    },
+    {
+      "url": "https://docs.pytorch.org/docs/stable/quantization.html",
+      "titles": [
+        "PyTorch：量化文档",
+        "PyTorch：量化概览"
+      ],
+      "uses": [
+        "graph.sources.quant",
+        "labs.quantization"
+      ],
+      "network": {
+        "http": 200,
+        "finalUrl": "https://docs.pytorch.org/docs/stable/quantization.html",
+        "pageTitle": "Redirecting&hellip;",
+        "milliseconds": 1621
+      },
+      "reachability": "可达",
+      "semantic": "官方重定向入口，尚需确认目标内容",
+      "originalNodes": [
+        {
+          "id": "quant",
+          "title": "模型量化"
+        },
+        {
+          "id": "serve",
+          "title": "训练、推理与性能"
+        }
+      ]
+    },
+    {
+      "url": "https://arxiv.org/abs/1503.02531",
+      "titles": [
+        "Distilling the Knowledge in a Neural Network（2015）"
+      ],
+      "uses": [
+        "graph.sources.distill"
+      ],
+      "network": {
+        "http": 200,
+        "finalUrl": "https://arxiv.org/abs/1503.02531",
+        "pageTitle": "[1503.02531] Distilling the Knowledge in a Neural Network",
+        "milliseconds": 529
+      },
+      "reachability": "可达",
+      "semantic": "页面题名与所列论文/官方文档主题匹配；此结论不是逐句公式审校",
+      "originalNodes": [
+        {
+          "id": "distill",
+          "title": "知识蒸馏"
+        }
+      ]
+    },
+    {
+      "url": "https://arxiv.org/abs/2010.11929",
+      "titles": [
+        "An Image Is Worth 16x16 Words（2020）"
+      ],
+      "uses": [
+        "graph.sources.vit"
+      ],
+      "network": {
+        "http": 200,
+        "finalUrl": "https://arxiv.org/abs/2010.11929",
+        "pageTitle": "[2010.11929] An Image is Worth 16x16 Words: Transformers for Image Recognition at Scale",
+        "milliseconds": 1190
+      },
+      "reachability": "可达",
+      "semantic": "页面题名与所列论文/官方文档主题匹配；此结论不是逐句公式审校",
+      "originalNodes": [
+        {
+          "id": "vit",
+          "title": "视觉 Transformer"
+        }
+      ]
+    },
+    {
+      "url": "https://arxiv.org/abs/1512.03385",
+      "titles": [
+        "Deep Residual Learning（2015）"
+      ],
+      "uses": [
+        "graph.sources.resnet"
+      ],
+      "network": {
+        "http": 200,
+        "finalUrl": "https://arxiv.org/abs/1512.03385",
+        "pageTitle": "[1512.03385] Deep Residual Learning for Image Recognition",
+        "milliseconds": 420
+      },
+      "reachability": "可达",
+      "semantic": "页面题名与所列论文/官方文档主题匹配；此结论不是逐句公式审校",
+      "originalNodes": [
+        {
+          "id": "resnet",
+          "title": "残差网络"
+        }
+      ]
+    },
+    {
+      "url": "https://arxiv.org/abs/1509.02971",
+      "titles": [
+        "Continuous Control with Deep Reinforcement Learning（2015）"
+      ],
+      "uses": [
+        "graph.sources.ddpg"
+      ],
+      "network": {
+        "http": 200,
+        "finalUrl": "https://arxiv.org/abs/1509.02971",
+        "pageTitle": "[1509.02971] Continuous control with deep reinforcement learning",
+        "milliseconds": 505
+      },
+      "reachability": "可达",
+      "semantic": "页面题名与所列论文/官方文档主题匹配；此结论不是逐句公式审校",
+      "originalNodes": [
+        {
+          "id": "ddpg",
+          "title": "确定性策略梯度"
+        }
+      ]
+    },
+    {
+      "url": "https://arxiv.org/abs/2006.04779",
+      "titles": [
+        "Conservative Q-Learning（2020）"
+      ],
+      "uses": [
+        "graph.sources.cql"
+      ],
+      "network": {
+        "http": 200,
+        "finalUrl": "https://arxiv.org/abs/2006.04779",
+        "pageTitle": "[2006.04779] Conservative Q-Learning for Offline Reinforcement Learning",
+        "milliseconds": 1839
+      },
+      "reachability": "可达",
+      "semantic": "页面题名与所列论文/官方文档主题匹配；此结论不是逐句公式审校",
+      "originalNodes": [
+        {
+          "id": "offline",
+          "title": "离线强化学习"
+        }
+      ]
+    },
+    {
+      "url": "https://otexts.com/fpp3/",
+      "titles": [
+        "Forecasting: Principles and Practice"
+      ],
+      "uses": [
+        "graph.sources.ts"
+      ],
+      "network": {
+        "http": 200,
+        "finalUrl": "https://otexts.com/fpp3/",
+        "pageTitle": "Forecasting: Principles and Practice",
+        "milliseconds": 5759
+      },
+      "reachability": "可达",
+      "semantic": "页面题名与所列论文/官方文档主题匹配；此结论不是逐句公式审校",
+      "originalNodes": [
+        {
+          "id": "timeseries",
+          "title": "时间序列预测"
+        },
+        {
+          "id": "arima",
+          "title": "ARIMA"
+        }
+      ]
+    },
+    {
+      "url": "https://arxiv.org/abs/1508.07909",
+      "titles": [
+        "Neural Machine Translation of Rare Words with Subword Units（2015）"
+      ],
+      "uses": [
+        "graph.sources.bpe",
+        "routes.token"
+      ],
+      "network": {
+        "http": 200,
+        "finalUrl": "https://arxiv.org/abs/1508.07909",
+        "pageTitle": "[1508.07909] Neural Machine Translation of Rare Words with Subword Units",
+        "milliseconds": 1592
+      },
+      "reachability": "可达",
+      "semantic": "页面题名与所列论文/官方文档主题匹配；此结论不是逐句公式审校",
+      "originalNodes": [
+        {
+          "id": "token",
+          "title": "分词与子词"
+        }
+      ]
+    },
+    {
+      "url": "https://arxiv.org/abs/1904.09751",
+      "titles": [
+        "The Curious Case of Neural Text Degeneration（2019）",
+        "Holtzman 等，2019 · The Curious Case of Neural Text Degeneration"
+      ],
+      "uses": [
+        "graph.sources.decode",
+        "routes.decoding"
+      ],
+      "network": {
+        "http": 200,
+        "finalUrl": "https://arxiv.org/abs/1904.09751",
+        "pageTitle": "[1904.09751] The Curious Case of Neural Text Degeneration",
+        "milliseconds": 349
+      },
+      "reachability": "可达",
+      "semantic": "页面题名与所列论文/官方文档主题匹配；此结论不是逐句公式审校",
+      "originalNodes": [
+        {
+          "id": "decoding",
+          "title": "文本解码与采样"
+        }
+      ]
+    },
+    {
+      "url": "https://arxiv.org/abs/2203.02155",
+      "titles": [
+        "Training language models to follow instructions（2022）",
+        "Ouyang 等，2022 · Training language models to follow instructions with human feedback"
+      ],
+      "uses": [
+        "graph.sources.instruct",
+        "routes.sft",
+        "routes.rlhf"
+      ],
+      "network": {
+        "http": 200,
+        "finalUrl": "https://arxiv.org/abs/2203.02155",
+        "pageTitle": "[2203.02155] Training language models to follow instructions with human feedback",
+        "milliseconds": 416
+      },
+      "reachability": "可达",
+      "semantic": "页面题名与所列论文/官方文档主题匹配；此结论不是逐句公式审校",
+      "originalNodes": [
+        {
+          "id": "pretrain",
+          "title": "语言模型预训练"
+        },
+        {
+          "id": "decoder",
+          "title": "因果解码器语言模型"
+        },
+        {
+          "id": "sft",
+          "title": "监督微调"
+        },
+        {
+          "id": "rlhf",
+          "title": "人类反馈强化学习"
+        },
+        {
+          "id": "prompt",
+          "title": "提示、上下文学习与工具"
+        },
+        {
+          "id": "llmeval",
+          "title": "语言模型评估与幻觉"
+        }
+      ]
+    },
+    {
+      "url": "https://arxiv.org/abs/2101.03961",
+      "titles": [
+        "Switch Transformers（2021）"
+      ],
+      "uses": [
+        "graph.sources.moe"
+      ],
+      "network": {
+        "http": 200,
+        "finalUrl": "https://arxiv.org/abs/2101.03961",
+        "pageTitle": "[2101.03961] Switch Transformers: Scaling to Trillion Parameter Models with Simple and Efficient Sparsity",
+        "milliseconds": 1391
+      },
+      "reachability": "可达",
+      "semantic": "页面题名与所列论文/官方文档主题匹配；此结论不是逐句公式审校",
+      "originalNodes": [
+        {
+          "id": "moe",
+          "title": "混合专家"
+        }
+      ]
+    },
+    {
+      "url": "https://arxiv.org/abs/2205.14135",
+      "titles": [
+        "FlashAttention（2022）"
+      ],
+      "uses": [
+        "graph.sources.flash"
+      ],
+      "network": {
+        "http": 200,
+        "finalUrl": "https://arxiv.org/abs/2205.14135",
+        "pageTitle": "[2205.14135] FlashAttention: Fast and Memory-Efficient Exact Attention with IO-Awareness",
+        "milliseconds": 332
+      },
+      "reachability": "可达",
+      "semantic": "页面题名与所列论文/官方文档主题匹配；此结论不是逐句公式审校",
+      "originalNodes": [
+        {
+          "id": "kv",
+          "title": "KV 缓存"
+        },
+        {
+          "id": "flash",
+          "title": "FlashAttention"
+        },
+        {
+          "id": "serve",
+          "title": "训练、推理与性能"
+        }
+      ]
+    },
+    {
+      "url": "https://inst.eecs.berkeley.edu/~cs188/textbook/search/",
+      "titles": [
+        "UC Berkeley CS188：搜索教材"
+      ],
+      "uses": [
+        "graph.sources.search"
+      ],
+      "network": {
+        "http": 200,
+        "finalUrl": "https://inst.eecs.berkeley.edu/~cs188/textbook/search/",
+        "pageTitle": "Search | Introduction to Artificial Intelligence",
+        "milliseconds": 2401
+      },
+      "reachability": "可达",
+      "semantic": "页面题名与所列论文/官方文档主题匹配；此结论不是逐句公式审校",
+      "originalNodes": [
+        {
+          "id": "astar",
+          "title": "启发式搜索"
+        }
+      ]
+    },
+    {
+      "url": "https://www.cs.toronto.edu/~graves/icml_2006.pdf",
+      "titles": [
+        "Connectionist Temporal Classification（2006）",
+        "Graves 等：CTC 原论文"
+      ],
+      "uses": [
+        "graph.sources.ctc",
+        "labs.ctc"
+      ],
+      "network": {
+        "http": 200,
+        "finalUrl": "https://www.cs.toronto.edu/~graves/icml_2006.pdf",
+        "milliseconds": 6644
+      },
+      "reachability": "可达",
+      "semantic": "HTTP可达；PDF/页面缺少HTML题名，内容匹配尚未独立核实",
+      "originalNodes": [
+        {
+          "id": "speech",
+          "title": "语音识别与合成"
+        },
+        {
+          "id": "ctc",
+          "title": "连接时序分类"
+        }
+      ]
+    },
+    {
+      "url": "https://www.deeplearningbook.org/contents/optimization.html",
+      "titles": [
+        "Deep Learning：优化",
+        "Deep Learning"
+      ],
+      "uses": [
+        "labs.optim",
+        "notes.refs.optimization"
+      ],
+      "network": {
+        "http": 200,
+        "finalUrl": "https://www.deeplearningbook.org/contents/optimization.html",
+        "milliseconds": 1536
+      },
+      "reachability": "可达",
+      "semantic": "HTTP可达；PDF/页面缺少HTML题名，内容匹配尚未独立核实",
+      "originalNodes": []
+    },
+    {
+      "url": "https://arxiv.org/abs/1711.05101",
+      "titles": [
+        "AdamW 原论文"
+      ],
+      "uses": [
+        "labs.optim"
+      ],
+      "network": {
+        "http": 200,
+        "finalUrl": "https://arxiv.org/abs/1711.05101",
+        "pageTitle": "[1711.05101] Decoupled Weight Decay Regularization",
+        "milliseconds": 488
+      },
+      "reachability": "可达",
+      "semantic": "页面题名与所列论文/官方文档主题匹配；此结论不是逐句公式审校",
+      "originalNodes": []
+    },
+    {
+      "url": "https://arxiv.org/html/1706.03762v7#S3.SS2.SSS1",
+      "titles": [
+        "Attention Is All You Need"
+      ],
+      "uses": [
+        "labs.attention",
+        "notes.refs.attention"
+      ],
+      "network": {
+        "http": 200,
+        "finalUrl": "https://arxiv.org/html/1706.03762v7#S3.SS2.SSS1",
+        "pageTitle": "Attention Is All You Need",
+        "milliseconds": 6653
+      },
+      "reachability": "可达",
+      "semantic": "已根据浏览工具返回的题名/正文核对主题匹配：Transformer原论文，§3.2.1缩放点积注意力",
+      "originalNodes": [],
+      "browserVerification": {
+        "status": "读取成功",
+        "detail": "Transformer原论文，§3.2.1缩放点积注意力",
+        "route": "宿主浏览工具；实际网络路由不可控、未知"
+      }
+    },
+    {
+      "url": "https://scikit-learn.org/stable/modules/mixture.html",
+      "titles": [
+        "scikit-learn 官方说明"
+      ],
+      "uses": [
+        "labs.gmm"
+      ],
+      "network": {
+        "http": 200,
+        "finalUrl": "https://scikit-learn.org/stable/modules/mixture.html",
+        "pageTitle": "2.1. Gaussian mixture models &#8212; scikit-learn 1.9.1 documentation",
+        "milliseconds": 1969
+      },
+      "reachability": "可达",
+      "semantic": "页面题名与所列论文/官方文档主题匹配；此结论不是逐句公式审校",
+      "originalNodes": []
+    },
+    {
+      "url": "https://www.deeplearningbook.org/contents/mlp.html",
+      "titles": [
+        "Deep Learning：前馈网络与反向传播"
+      ],
+      "uses": [
+        "labs.mlp"
+      ],
+      "network": {
+        "http": 200,
+        "finalUrl": "https://www.deeplearningbook.org/contents/mlp.html",
+        "milliseconds": 1975
+      },
+      "reachability": "可达",
+      "semantic": "HTTP可达；PDF/页面缺少HTML题名，内容匹配尚未独立核实",
+      "originalNodes": []
+    },
+    {
+      "url": "http://incompleteideas.net/book/the-book-2nd.html",
+      "titles": [
+        "Sutton & Barto：Reinforcement Learning",
+        "Sutton & Barto：时序差分"
+      ],
+      "uses": [
+        "labs.dp",
+        "labs.qlearn",
+        "labs.sarsa",
+        "labs.td"
+      ],
+      "network": {
+        "http": 200,
+        "finalUrl": "http://incompleteideas.net/book/the-book-2nd.html",
+        "pageTitle": "Sutton &amp; Barto Book: Reinforcement Learning: An Introduction",
+        "milliseconds": 862
+      },
+      "reachability": "可达",
+      "semantic": "页面题名与所列论文/官方文档主题匹配；此结论不是逐句公式审校",
+      "originalNodes": []
+    },
+    {
+      "url": "https://inst.eecs.berkeley.edu/~cs188/textbook/search/informed.html",
+      "titles": [
+        "Berkeley CS188：搜索"
+      ],
+      "uses": [
+        "labs.astar"
+      ],
+      "network": {
+        "http": 200,
+        "finalUrl": "https://inst.eecs.berkeley.edu/~cs188/textbook/search/informed.html",
+        "pageTitle": "1.4 Informed Search | Introduction to Artificial Intelligence",
+        "milliseconds": 5795
+      },
+      "reachability": "可达",
+      "semantic": "页面题名与所列论文/官方文档主题匹配；此结论不是逐句公式审校",
+      "originalNodes": []
+    },
+    {
+      "url": "https://www.deeplearningbook.org/contents/convnets.html",
+      "titles": [
+        "Deep Learning：卷积网络"
+      ],
+      "uses": [
+        "labs.convolution"
+      ],
+      "network": {
+        "http": 200,
+        "finalUrl": "https://www.deeplearningbook.org/contents/convnets.html",
+        "milliseconds": 5727
+      },
+      "reachability": "可达",
+      "semantic": "HTTP可达；PDF/页面缺少HTML题名，内容匹配尚未独立核实",
+      "originalNodes": []
+    },
+    {
+      "url": "https://developers.google.com/machine-learning/recommendation/collaborative/matrix",
+      "titles": [
+        "Google 推荐系统：矩阵分解"
+      ],
+      "uses": [
+        "labs.matrixfactor"
+      ],
+      "network": {
+        "error": "direct-timeout-6s"
+      },
+      "reachability": "直连失败，无法核实",
+      "semantic": "已根据浏览工具返回的题名/正文核对主题匹配：Google官方矩阵分解，U/V嵌入与WALS/SGD说明",
+      "originalNodes": [],
+      "browserVerification": {
+        "status": "读取成功",
+        "detail": "Google官方矩阵分解，U/V嵌入与WALS/SGD说明",
+        "route": "宿主浏览工具；实际网络路由不可控、未知"
+      }
+    },
+    {
+      "url": "https://huggingface.co/docs/transformers/generation_strategies",
+      "titles": [
+        "Transformers：生成策略"
+      ],
+      "uses": [
+        "labs.decoding"
+      ],
+      "network": {
+        "error": "direct-timeout-6s"
+      },
+      "reachability": "直连失败，无法核实",
+      "semantic": "已根据浏览工具返回的题名/正文核对主题匹配：Hugging Face官方生成策略，贪心与采样",
+      "originalNodes": [],
+      "browserVerification": {
+        "status": "读取成功",
+        "detail": "Hugging Face官方生成策略，贪心与采样",
+        "route": "宿主浏览工具；实际网络路由不可控、未知"
+      }
+    },
+    {
+      "url": "https://cs229.stanford.edu/section/cs229-prob.pdf",
+      "titles": [
+        "Stanford CS229：概率复习"
+      ],
+      "uses": [
+        "labs.bayes"
+      ],
+      "network": {
+        "error": "direct-walltime-limit-8s"
+      },
+      "reachability": "直连失败，无法核实",
+      "semantic": "已根据浏览工具返回的题名/正文核对主题匹配：Stanford CS229，Maleki和Do概率复习12页",
+      "originalNodes": [],
+      "browserVerification": {
+        "status": "读取成功",
+        "detail": "Stanford CS229，Maleki和Do概率复习12页",
+        "route": "宿主浏览工具；实际网络路由不可控、未知"
+      }
+    },
+    {
+      "url": "https://www.deeplearningbook.org/contents/prob.html",
+      "titles": [
+        "Deep Learning：信息论"
+      ],
+      "uses": [
+        "labs.information"
+      ],
+      "network": {
+        "http": 200,
+        "finalUrl": "https://www.deeplearningbook.org/contents/prob.html",
+        "milliseconds": 3270
+      },
+      "reachability": "可达",
+      "semantic": "HTTP可达；PDF/页面缺少HTML题名，内容匹配尚未独立核实",
+      "originalNodes": []
+    },
+    {
+      "url": "https://web.stanford.edu/class/cme308/OldWebsite/notes/MonteCarlo.pdf",
+      "titles": [
+        "Stanford：Monte Carlo"
+      ],
+      "uses": [
+        "labs.sampling"
+      ],
+      "network": {
+        "http": 404,
+        "finalUrl": "https://web.stanford.edu/class/cme308/OldWebsite/notes/MonteCarlo.pdf",
+        "pageTitle": "Page not found : Stanford University",
+        "milliseconds": 1731
+      },
+      "reachability": "失效404",
+      "semantic": "本次直连未能取得最终正文，不能仅据状态判定内容",
+      "originalNodes": []
+    },
+    {
+      "url": "https://scikit-learn.org/stable/modules/gaussian_process.html",
+      "titles": [
+        "scikit-learn 官方说明"
+      ],
+      "uses": [
+        "labs.gp"
+      ],
+      "network": {
+        "http": 200,
+        "finalUrl": "https://scikit-learn.org/stable/modules/gaussian_process.html",
+        "pageTitle": "1.7. Gaussian Processes &#8212; scikit-learn 1.9.1 documentation",
+        "milliseconds": 3177
+      },
+      "reachability": "可达",
+      "semantic": "页面题名与所列论文/官方文档主题匹配；此结论不是逐句公式审校",
+      "originalNodes": []
+    },
+    {
+      "url": "https://www.statsmodels.org/stable/generated/statsmodels.tsa.arima.model.ARIMA.html",
+      "titles": [
+        "statsmodels：ARIMA"
+      ],
+      "uses": [
+        "labs.arima"
+      ],
+      "network": {
+        "http": 200,
+        "finalUrl": "https://www.statsmodels.org/stable/generated/statsmodels.tsa.arima.model.ARIMA.html",
+        "pageTitle": "statsmodels.tsa.arima.model.ARIMA &#8212; statsmodels 0.15.0",
+        "milliseconds": 5580
+      },
+      "reachability": "可达",
+      "semantic": "页面题名与所列论文/官方文档主题匹配；此结论不是逐句公式审校",
+      "originalNodes": []
+    },
+    {
+      "url": "https://www.deeplearningbook.org/contents/rnn.html",
+      "titles": [
+        "Deep Learning：序列模型"
+      ],
+      "uses": [
+        "labs.rnn",
+        "labs.lstm",
+        "labs.gru"
+      ],
+      "network": {
+        "http": 200,
+        "finalUrl": "https://www.deeplearningbook.org/contents/rnn.html",
+        "milliseconds": 2334
+      },
+      "reachability": "可达",
+      "semantic": "HTTP可达；PDF/页面缺少HTML题名，内容匹配尚未独立核实",
+      "originalNodes": []
+    },
+    {
+      "url": "https://docs.pytorch.org/docs/stable/generated/torch.nn.LayerNorm.html",
+      "titles": [
+        "PyTorch：LayerNorm"
+      ],
+      "uses": [
+        "labs.normalization"
+      ],
+      "network": {
+        "http": 200,
+        "finalUrl": "https://docs.pytorch.org/docs/stable/generated/torch.nn.LayerNorm.html",
+        "pageTitle": "Redirecting&hellip;",
+        "milliseconds": 801
+      },
+      "reachability": "可达",
+      "semantic": "官方重定向入口，尚需确认目标内容",
+      "originalNodes": []
+    },
+    {
+      "url": "https://docs.pytorch.org/docs/stable/generated/torch.nn.BatchNorm1d.html",
+      "titles": [
+        "PyTorch：BatchNorm1d"
+      ],
+      "uses": [
+        "labs.normalization"
+      ],
+      "network": {
+        "http": 200,
+        "finalUrl": "https://docs.pytorch.org/docs/stable/generated/torch.nn.BatchNorm1d.html",
+        "pageTitle": "Redirecting&hellip;",
+        "milliseconds": 1272
+      },
+      "reachability": "可达",
+      "semantic": "官方重定向入口，尚需确认目标内容",
+      "originalNodes": []
+    },
+    {
+      "url": "https://docs.pytorch.org/docs/stable/generated/torch.nn.Dropout.html",
+      "titles": [
+        "PyTorch：Dropout"
+      ],
+      "uses": [
+        "labs.dropout"
+      ],
+      "network": {
+        "http": 200,
+        "finalUrl": "https://docs.pytorch.org/docs/stable/generated/torch.nn.Dropout.html",
+        "pageTitle": "Redirecting&hellip;",
+        "milliseconds": 937
+      },
+      "reachability": "可达",
+      "semantic": "官方重定向入口，尚需确认目标内容",
+      "originalNodes": []
+    },
+    {
+      "url": "https://www.jmlr.org/papers/v9/vandermaaten08a.html",
+      "titles": [
+        "t-SNE 原论文"
+      ],
+      "uses": [
+        "labs.tsne"
+      ],
+      "network": {
+        "http": 200,
+        "finalUrl": "https://www.jmlr.org/papers/v9/vandermaaten08a.html",
+        "pageTitle": "Visualizing Data using t-SNE",
+        "milliseconds": 697
+      },
+      "reachability": "可达",
+      "semantic": "页面题名与所列论文/官方文档主题匹配；此结论不是逐句公式审校",
+      "originalNodes": []
+    },
+    {
+      "url": "https://spinningup.openai.com/en/latest/spinningup/rl_intro3.html",
+      "titles": [
+        "Spinning Up：策略梯度"
+      ],
+      "uses": [
+        "labs.pg"
+      ],
+      "network": {
+        "http": 200,
+        "finalUrl": "https://spinningup.openai.com/en/latest/spinningup/rl_intro3.html",
+        "pageTitle": "Part 3: Intro to Policy Optimization &mdash; Spinning Up documentation",
+        "milliseconds": 1804
+      },
+      "reachability": "可达",
+      "semantic": "页面题名与所列论文/官方文档主题匹配；此结论不是逐句公式审校",
+      "originalNodes": []
+    },
+    {
+      "url": "https://www.nature.com/articles/nature14236",
+      "titles": [
+        "DQN 原论文"
+      ],
+      "uses": [
+        "labs.dqn"
+      ],
+      "network": {
+        "error": "direct-walltime-limit-8s"
+      },
+      "reachability": "直连失败，无法核实",
+      "semantic": "DQN论文DOI与本地题名对应；本轮未取得出版社正文，不能确认全文内容。",
+      "originalNodes": [],
+      "browserVerification": {
+        "status": "失败",
+        "detail": "出版社身份/同意跳转被工具拒绝，未登录，不继续等待"
+      }
+    },
+    {
+      "url": "https://spinningup.openai.com/en/latest/algorithms/ppo.html",
+      "titles": [
+        "Spinning Up：PPO"
+      ],
+      "uses": [
+        "labs.ppo"
+      ],
+      "network": {
+        "http": 200,
+        "finalUrl": "https://spinningup.openai.com/en/latest/algorithms/ppo.html",
+        "pageTitle": "Proximal Policy Optimization &mdash; Spinning Up documentation",
+        "milliseconds": 2070
+      },
+      "reachability": "可达",
+      "semantic": "页面题名与所列论文/官方文档主题匹配；此结论不是逐句公式审校",
+      "originalNodes": []
+    },
+    {
+      "url": "https://spinningup.openai.com/en/latest/algorithms/ddpg.html",
+      "titles": [
+        "Spinning Up：DDPG"
+      ],
+      "uses": [
+        "labs.ddpg"
+      ],
+      "network": {
+        "http": 200,
+        "finalUrl": "https://spinningup.openai.com/en/latest/algorithms/ddpg.html",
+        "pageTitle": "Deep Deterministic Policy Gradient &mdash; Spinning Up documentation",
+        "milliseconds": 2109
+      },
+      "reachability": "可达",
+      "semantic": "页面题名与所列论文/官方文档主题匹配；此结论不是逐句公式审校",
+      "originalNodes": []
+    },
+    {
+      "url": "https://spinningup.openai.com/en/latest/algorithms/sac.html",
+      "titles": [
+        "Spinning Up：SAC"
+      ],
+      "uses": [
+        "labs.sac"
+      ],
+      "network": {
+        "http": 200,
+        "finalUrl": "https://spinningup.openai.com/en/latest/algorithms/sac.html",
+        "pageTitle": "Soft Actor-Critic &mdash; Spinning Up documentation",
+        "milliseconds": 1285
+      },
+      "reachability": "可达",
+      "semantic": "页面题名与所列论文/官方文档主题匹配；此结论不是逐句公式审校",
+      "originalNodes": []
+    },
+    {
+      "url": "https://arxiv.org/html/1711.05101v3#S2",
+      "titles": [
+        "Decoupled Weight Decay Regularization"
+      ],
+      "uses": [
+        "notes.refs.adamw"
+      ],
+      "network": {
+        "http": 200,
+        "finalUrl": "https://arxiv.org/html/1711.05101v3#S2",
+        "pageTitle": "Decoupled Weight Decay Regularization",
+        "milliseconds": 2078
+      },
+      "reachability": "可达",
+      "semantic": "已根据浏览工具返回的题名/正文核对主题匹配：AdamW原论文，§2解耦衰减",
+      "originalNodes": [],
+      "browserVerification": {
+        "status": "读取成功",
+        "detail": "AdamW原论文，§2解耦衰减",
+        "route": "宿主浏览工具；实际网络路由不可控、未知"
+      }
+    },
+    {
+      "url": "https://scikit-learn.org/stable/modules/linear_model.html#ridge-regression-and-classification",
+      "titles": [
+        "Linear Models"
+      ],
+      "uses": [
+        "notes.refs.linear"
+      ],
+      "network": {
+        "http": 200,
+        "finalUrl": "https://scikit-learn.org/stable/modules/linear_model.html#ridge-regression-and-classification",
+        "pageTitle": "1.1. Linear Models &#8212; scikit-learn 1.9.1 documentation",
+        "milliseconds": 6651
+      },
+      "reachability": "可达",
+      "semantic": "页面题名与所列论文/官方文档主题匹配；此结论不是逐句公式审校",
+      "originalNodes": []
+    },
+    {
+      "url": "https://scikit-learn.org/stable/modules/clustering.html#k-means",
+      "titles": [
+        "Clustering"
+      ],
+      "uses": [
+        "notes.refs.kmeans"
+      ],
+      "network": {
+        "http": 200,
+        "finalUrl": "https://scikit-learn.org/stable/modules/clustering.html#k-means",
+        "pageTitle": "2.3. Clustering &#8212; scikit-learn 1.9.1 documentation",
+        "milliseconds": 7849
+      },
+      "reachability": "可达",
+      "semantic": "页面题名与所列论文/官方文档主题匹配；此结论不是逐句公式审校",
+      "originalNodes": []
+    },
+    {
+      "url": "https://scikit-learn.org/stable/modules/decomposition.html#pca",
+      "titles": [
+        "Decomposing signals in components"
+      ],
+      "uses": [
+        "notes.refs.pca"
+      ],
+      "network": {
+        "http": 200,
+        "finalUrl": "https://scikit-learn.org/stable/modules/decomposition.html#pca",
+        "pageTitle": "2.5. Decomposing signals in components (matrix factorization problems) &#8212; scikit-learn 1.9.1 documentation",
+        "milliseconds": 1819
+      },
+      "reachability": "可达",
+      "semantic": "页面题名与所列论文/官方文档主题匹配；此结论不是逐句公式审校",
+      "originalNodes": []
+    },
+    {
+      "url": "https://scikit-learn.org/stable/modules/neighbors.html#nearest-neighbors-classification",
+      "titles": [
+        "Nearest Neighbors"
+      ],
+      "uses": [
+        "notes.refs.knn"
+      ],
+      "network": {
+        "http": 200,
+        "finalUrl": "https://scikit-learn.org/stable/modules/neighbors.html#nearest-neighbors-classification",
+        "pageTitle": "1.6. Nearest Neighbors &#8212; scikit-learn 1.9.1 documentation",
+        "milliseconds": 1706
+      },
+      "reachability": "可达",
+      "semantic": "页面题名与所列论文/官方文档主题匹配；此结论不是逐句公式审校",
+      "originalNodes": []
+    },
+    {
+      "url": "https://www.stat.berkeley.edu/~breiman/randomforest2001.pdf",
+      "titles": [
+        "Random Forests"
+      ],
+      "uses": [
+        "notes.refs.forest"
+      ],
+      "network": {
+        "error": "direct-walltime-limit-8s"
+      },
+      "reachability": "直连失败，无法核实",
+      "semantic": "已根据浏览工具返回的题名/正文核对主题匹配：Breiman 2001 Random Forests，33页",
+      "originalNodes": [],
+      "browserVerification": {
+        "status": "读取成功",
+        "detail": "Breiman 2001 Random Forests，33页",
+        "route": "宿主浏览工具；实际网络路由不可控、未知"
+      }
+    },
+    {
+      "url": "https://doi.org/10.1007/BF00994018",
+      "titles": [
+        "Support-Vector Networks"
+      ],
+      "uses": [
+        "notes.refs.svm"
+      ],
+      "network": {
+        "http": 303,
+        "finalUrl": "https://link.springer.com/article/10.1007/BF00994018",
+        "milliseconds": 941
+      },
+      "reachability": "其他HTTP状态，需复核",
+      "semantic": "已核对题名作者年份与支持向量网络主题匹配；未获取付费全文",
+      "originalNodes": [],
+      "browserVerification": {
+        "status": "读取成功",
+        "detail": "出版社摘要页：Cortes、Vapnik；1995年；Support-vector networks。全文为订阅内容，未登录获取。",
+        "route": "宿主浏览工具；实际网络路由未知"
+      }
+    },
+    {
+      "url": "https://doi.org/10.1038/nature14236",
+      "titles": [
+        "Human-level control through deep reinforcement learning"
+      ],
+      "uses": [
+        "notes.refs.dqn"
+      ],
+      "network": {
+        "http": 302,
+        "finalUrl": "https://idp.nature.com/transit",
+        "milliseconds": 468,
+        "redirectQueryOmitted": true
+      },
+      "reachability": "其他HTTP状态，需复核",
+      "semantic": "DQN论文DOI与本地题名对应；本轮未取得出版社正文，不能确认全文内容。",
+      "originalNodes": [],
+      "browserVerification": {
+        "status": "失败",
+        "detail": "出版社身份/同意跳转被工具拒绝，未登录，不继续等待"
+      }
+    },
+    {
+      "url": "https://arxiv.org/abs/2005.14165",
+      "titles": [
+        "Brown 等，2020 · Language Models are Few-Shot Learners"
+      ],
+      "uses": [
+        "routes.decoder",
+        "routes.autoregressive",
+        "routes.pretrain",
+        "routes.prompt"
+      ],
+      "network": {
+        "http": 200,
+        "finalUrl": "https://arxiv.org/abs/2005.14165",
+        "pageTitle": "[2005.14165] Language Models are Few-Shot Learners",
+        "milliseconds": 616
+      },
+      "reachability": "可达",
+      "semantic": "页面题名与所列论文/官方文档主题匹配；此结论不是逐句公式审校",
+      "originalNodes": []
+    },
+    {
+      "url": "https://arxiv.org/abs/2309.06180",
+      "titles": [
+        "Kwon 等，2023 · Efficient Memory Management for Large Language Model Serving with PagedAttention"
+      ],
+      "uses": [
+        "routes.kv"
+      ],
+      "network": {
+        "http": 200,
+        "finalUrl": "https://arxiv.org/abs/2309.06180",
+        "pageTitle": "[2309.06180] Efficient Memory Management for Large Language Model Serving with PagedAttention",
+        "milliseconds": 570
+      },
+      "reachability": "可达",
+      "semantic": "页面题名与所列论文/官方文档主题匹配；此结论不是逐句公式审校",
+      "originalNodes": []
+    },
+    {
+      "url": "https://arxiv.org/abs/2004.04906",
+      "titles": [
+        "Karpukhin 等，2020 · Dense Passage Retrieval"
+      ],
+      "uses": [
+        "routes.retrieval"
+      ],
+      "network": {
+        "http": 200,
+        "finalUrl": "https://arxiv.org/abs/2004.04906",
+        "pageTitle": "[2004.04906] Dense Passage Retrieval for Open-Domain Question Answering",
+        "milliseconds": 418
+      },
+      "reachability": "可达",
+      "semantic": "页面题名与所列论文/官方文档主题匹配；此结论不是逐句公式审校",
+      "originalNodes": []
+    },
+    {
+      "url": "https://arxiv.org/abs/1901.04085",
+      "titles": [
+        "Nogueira 与 Cho，2019 · Passage Re-ranking with BERT"
+      ],
+      "uses": [
+        "routes.rerank"
+      ],
+      "network": {
+        "http": 200,
+        "finalUrl": "https://arxiv.org/abs/1901.04085",
+        "pageTitle": "[1901.04085] Passage Re-ranking with BERT",
+        "milliseconds": 241
+      },
+      "reachability": "可达",
+      "semantic": "页面题名与所列论文/官方文档主题匹配；此结论不是逐句公式审校",
+      "originalNodes": []
+    },
+    {
+      "url": "https://arxiv.org/abs/2210.03629",
+      "titles": [
+        "Yao 等，2022 · ReAct"
+      ],
+      "uses": [
+        "routes.agent",
+        "routes.tools",
+        "routes.agent-memory",
+        "routes.agent-plan",
+        "routes.agent-eval"
+      ],
+      "network": {
+        "http": 200,
+        "finalUrl": "https://arxiv.org/abs/2210.03629",
+        "pageTitle": "[2210.03629] ReAct: Synergizing Reasoning and Acting in Language Models",
+        "milliseconds": 348
+      },
+      "reachability": "可达",
+      "semantic": "页面题名与所列论文/官方文档主题匹配；此结论不是逐句公式审校",
+      "originalNodes": []
+    },
+    {
+      "url": "https://arxiv.org/abs/2109.07958",
+      "titles": [
+        "Lin、Hilton、Evans，2021 · TruthfulQA: Measuring How Models Mimic Human Falsehoods"
+      ],
+      "uses": [
+        "routes.llmeval"
+      ],
+      "reachability": "浏览工具读取成功（未单独直连）",
+      "browserVerification": {
+        "status": "读取成功",
+        "detail": "原始论文题名、三位作者、2021首发；truthfulness评测与模仿错误信念",
+        "route": "宿主浏览工具；实际网络路由不可控、未知"
+      },
+      "semantic": "与语言模型事实可靠性评估主题匹配；不能以TruthfulQA一项替代全部任务评测"
+    }
+  ],
+  "semanticFindings": [
+    {
+      "scope": "routes.token",
+      "issue": "此前仅引用Attention论文，未直接支持BPE",
+      "action": "已在routes.js更正为Sennrich/Haddow/Birch 2015子词论文",
+      "url": "https://arxiv.org/abs/1508.07909"
+    },
+    {
+      "scope": "routes.llmeval",
+      "issue": "此前引用GPT-3通用评估，不够直接覆盖事实可靠性",
+      "action": "已在routes.js更正为Lin/Hilton/Evans 2021 TruthfulQA",
+      "url": "https://arxiv.org/abs/2109.07958"
+    },
+    {
+      "scope": "graph.nodes.kv",
+      "issue": "原节点引用Attention/FlashAttention为相关基础，PagedAttention更直接涉及KV缓存管理",
+      "suggestion": "可补充Kwon等2023 PagedAttention，保留原基础来源"
+    },
+    {
+      "scope": "graph.nodes.rerank",
+      "issue": "原节点引用BERT仅为架构背景，未直接定位重排研究",
+      "suggestion": "可补充Nogueira与Cho 2019 Passage Re-ranking with BERT"
+    },
+    {
+      "scope": "年份",
+      "issue": "Adam2014/2015、VAE2013/2014等分别是预印本首发/会议年份，不应仅因不同认定错误",
+      "suggestion": "统一标注首发年份，或同时列会议年份"
+    },
+    {
+      "scope": "全文边界",
+      "issue": "本次核验网络状态、资料题名与主题，未对141节点全部公式和52实验逐句文献校勘",
+      "suggestion": "不应将该JSON宣称为完整学术审稿证明"
+    }
+  ],
+  "replacementSuggestions": [
+    {
+      "from": "https://web.stanford.edu/class/cme308/OldWebsite/notes/MonteCarlo.pdf",
+      "to": "https://www.deeplearningbook.org/contents/monte_carlo.html",
+      "title": "Goodfellow、Bengio、Courville，2016 · Deep Learning 第17章 Monte Carlo Methods",
+      "reason": "原URL本机直连HTTP404；替代为作者官方教材，浏览工具读取正文，主题匹配",
+      "affected": [
+        "labs.sampling"
+      ],
+      "applyStatus": "交主控映射，未修改原版源码"
+    }
+  ],
+  "limitations": [
+    "原生Node请求未使用代理，但无法据此保证操作系统/网络路由不经透明转发。",
+    "宿主浏览工具具体路由未知，不能声称其不消耗代理流量。",
+    "HTTP成功不保证页面具体论证支持每一条教学文字。",
+    "超时/出版社多跳不代表链接永久失效，未重复等待。"
+  ]
+}

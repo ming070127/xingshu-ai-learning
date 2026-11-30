@@ -1,0 +1,152 @@
+/* Shared learning surfaces: restrained astronomy, clear teaching graphics. */
+:root{--ex-bg:#0a101b;--ex-panel:#101a29;--ex-raised:#172437;--ex-line:#304157;--ex-ink:#eef2f7;--ex-muted:#afbed0;--ex-accent:#b4dfce;--ex-gold:#e5bd7c;--ex-radius:8px;color-scheme:dark}
+body{font-family:"Microsoft YaHei UI","PingFang SC",sans-serif}
+button,input,select,textarea{font-family:inherit}button{cursor:pointer}button:disabled{cursor:default}
+::selection{background:#375f69;color:#fff}input,textarea{caret-color:var(--ex-accent)}
+.app .topbar{background:#0a1221ec;border-bottom-color:var(--ex-line)}
+.app .rail{background:#0c1523ed}.app .rail .rail-header{margin-bottom:18px}
+.app .reader{background:#101927f5}.app .reader-nav{background:#101927;border-bottom:1px solid var(--ex-line)}
+.app .reader-content{padding:24px 26px 36px;font-size:14px;line-height:1.95}
+.app .reader-content h2{font-weight:600}.app .reader-content p{max-width:72ch}
+.app .node-summary{font-size:16px;line-height:1.9}
+.app .domain,.app .select{min-height:40px}.app .list-view{padding-top:102px}
+.app .stage-head h2{font-size:24px;font-weight:500;letter-spacing:0}
+.app .stage-head p{color:#c1ccda}.app .focus-control{background:#0a1524dc;padding:8px 12px;border-radius:6px}
+.app .icon{min-width:36px;min-height:36px}.app .text-btn{min-height:40px}
+.app .rail-foot{line-height:1.8;color:var(--ex-muted)}
+.experience-rail-catalog{margin-top:12px}.experience-rail-catalog summary{cursor:pointer;padding:10px 0;color:var(--ex-accent);font-size:13px;line-height:1.8}
+.lab-entry{background:#142b30;border:0;border-radius:var(--ex-radius)}
+.lab-entry p{font-size:13px!important}.lab-entry button{font-weight:600}
+.lab-unavailable{font-size:13px;line-height:1.8}
+.lab-shell{--lab-line:var(--ex-line);grid-template-rows:auto auto minmax(0,1fr);font-size:14px}
+.lab-header{gap:12px;padding:12px 24px;background:#0a1323f2;flex-wrap:nowrap!important}
+.lab-header h1,.lab-header:has(#learnToggle) h1{font-size:20px;line-height:1.5;letter-spacing:0;font-weight:600}
+.lab-header>div{min-width:0;flex:1}.lab-header p{color:var(--ex-muted);font-size:12px}
+.lab-header .lab-runtime{display:none}.lab-header button{min-height:40px;font-size:13px!important;border-color:var(--ex-line);background:var(--ex-raised);white-space:nowrap}
+.lab-header #learnToggle,.lab-header #learnHubButton{font-size:13px}
+.lab-tabs[hidden]{display:none!important}
+.experience-picker{display:flex;align-items:center;gap:12px;padding:9px 24px;background:#101a29f5;border-bottom:1px solid var(--ex-line);color:var(--ex-muted);font-size:13px;min-width:0}
+.experience-picker select{max-width:370px;min-width:0;flex:1;min-height:38px;padding:6px 12px;background:#172437;color:var(--ex-ink);border:1px solid #425670;border-radius:6px;font:inherit}
+.experience-picker button{margin-left:auto;background:transparent;border:0;color:var(--ex-accent);font-size:13px;min-height:38px}
+.lab-body{padding:20px 24px 32px;scroll-padding-top:20px}
+.lab-intro{align-items:center;gap:20px;margin-bottom:18px}.lab-question{font-size:16px;font-weight:400;max-width:75ch;line-height:1.8}
+.lab-data-label{background:#101a29e8;border-color:#425670;color:#bdccdf}
+.lab-work{grid-template-columns:minmax(0,1fr) 300px;gap:20px;max-width:1760px;margin:auto}
+.lab-visual{border:1px solid var(--ex-line);border-radius:var(--ex-radius);background:#0b1422f5}
+.lab-chart-header{padding:12px 16px;background:#101a29;border-color:var(--ex-line)}
+.lab-chart-header strong{font-size:14px;font-weight:600}.lab-chart-header>span{font-variant-numeric:tabular-nums;color:var(--ex-gold)}
+.experience-process{padding:11px 16px;border-bottom:1px solid var(--ex-line);background:#111e2b}
+.experience-process>div{display:flex;justify-content:space-between;gap:12px;font-size:12px;color:var(--ex-muted)}
+.experience-process strong{font-weight:500;color:var(--ex-accent)}.experience-process p{margin:5px 0 0;color:#d4dfeb;font-size:13px;line-height:1.8}
+.lab-view-tools{padding:8px 12px;gap:6px;background:#0d1827;border-color:var(--ex-line)}
+.lab-view-tools button{min-height:36px;min-width:36px;background:#182638;border-color:#3b4e67;color:#dbe5f1}
+.lab-three-tag{font-size:12px;color:var(--ex-muted);margin-right:10px}
+.lab-projection-label{margin-left:auto}.lab-projection-label select{font-size:12px;border-color:#3b4e67}
+.experience-view-options{display:flex;justify-content:flex-end;gap:20px;align-items:center;padding:5px 14px;border-bottom:1px solid var(--ex-line);font-size:12px;color:var(--ex-muted)}
+.experience-view-options label{display:flex;gap:7px;align-items:center;min-height:28px}
+.experience-view-options input[type=range]{width:84px;accent-color:var(--ex-accent)}
+.experience-view-options input[type=checkbox]{width:15px;height:15px;accent-color:var(--ex-accent)}
+.lab-plot-wrap{height:430px;background:#0b1422}.lab-scene-note{font-size:12px;line-height:1.8;min-height:0;padding:10px 16px;background:#101a29;border-color:var(--ex-line)}
+.lab-aux-wrap{height:150px;background:#0b1422}.lab-legend{background:#0b1422;padding:10px 16px;border-color:var(--ex-line)}
+.lab-event{background:#101a29;padding:12px 16px;border-color:var(--ex-line);min-height:0}
+.lab-settings{background:#101a29f5;padding:18px;border-radius:var(--ex-radius);position:sticky;top:0;max-height:calc(100dvh - 180px);overflow:auto;scrollbar-width:thin;scrollbar-color:#5a708b #101a29}
+.lab-settings h2{font-size:16px;font-weight:600;margin:0 0 12px}.lab-settings .lab-actions{margin:0 0 14px;gap:6px}
+.lab-actions button{font-size:13px;flex:1;min-width:82px;min-height:40px;padding:7px 10px;border-color:#40536d;background:#1a2a3e}
+.lab-actions button.primary{background:var(--ex-accent);color:#0d2a24;border-color:var(--ex-accent)}
+.lab-control{margin-bottom:14px}.lab-control-top{font-size:13px;margin-bottom:4px}.lab-control output{font-size:13px}
+.lab-control input[type=range]{height:28px}.lab-control select{font-size:13px;min-height:40px}.lab-control small{font-size:12px;line-height:1.7}
+.lab-hint{margin:0 0 16px;line-height:1.8}.lab-stat{font-size:12px;gap:10px;padding:8px 0;border-color:var(--ex-line)}.lab-stat dt{color:var(--ex-muted)}
+.lab-stat dd{font-variant-numeric:tabular-nums}.lab-stats{margin-top:16px}.lab-note{color:var(--ex-muted)}
+.lab-explanation{max-width:1760px;margin:24px auto 0;background:#101a29f5;border-radius:var(--ex-radius);gap:36px;padding:22px 24px}
+.lab-explanation p{max-width:72ch;line-height:1.9}.lab-explanation h2{font-size:15px;font-weight:600}
+.lab-catalog{background:#101a29ed;border:1px solid var(--ex-line);border-radius:var(--ex-radius);margin-bottom:16px}
+.lab-catalog:not([open]){display:none}
+.experience-view-menu>summary{display:none}
+.experience-view-menu>summary>span{color:var(--ex-muted);font-size:11px;margin-left:auto}
+.lab-catalog summary{font-size:14px}.lab-catalog-list{grid-template-columns:repeat(4,minmax(0,1fr));gap:0 18px}
+.lab-catalog-list button,.lab-catalog-pending{border:0;border-bottom:1px solid var(--ex-line);border-radius:0;background:transparent;padding:12px 4px;min-height:66px}
+.lab-catalog-list button:hover{background:#192c3e}.lab-catalog-pending{opacity:1}.lab-license{max-width:1760px;margin:20px auto 0;background:#101a29eb;color:var(--ex-muted)}
+.learn-coach{border:1px solid var(--ex-line);background:#101a29f5;border-radius:var(--ex-radius);margin-bottom:18px}
+.learn-coach summary{font-size:14px;padding:12px 16px}.learn-coach-content{padding:0 16px 18px}.learn-coach p{max-width:75ch;line-height:1.85}
+.learn-coach .learn-tabs{border-bottom:1px solid var(--ex-line);gap:16px;margin:0 0 16px;padding:0}
+.learn-coach .learn-tabs button{background:transparent;border:0;border-bottom:2px solid transparent;border-radius:0;padding:10px 0;min-height:44px;color:var(--ex-muted)}
+.learn-coach .learn-tabs button[aria-pressed=true]{border-color:var(--ex-accent);color:var(--ex-accent)}
+.learning-shell{background:linear-gradient(120deg,#0a1222f5,#0a101bec),var(--experience-sky);background-size:cover;font-size:14px;line-height:1.8}
+.learning-header{background:#0d1727f5;padding:14px 24px;gap:20px;border-color:var(--ex-line)}
+.learning-header h1{font-size:22px;font-weight:600}.learning-header p{font-size:12px;color:var(--ex-muted)}
+.learning-header>span{font-size:13px;color:var(--ex-accent);font-variant-numeric:tabular-nums}
+.learning-layout{grid-template-columns:190px minmax(0,1fr)}
+#learnNav{padding:20px 12px;background:#0d1727e8;border-color:var(--ex-line)}
+#learnNav button{font-size:14px;padding:10px 12px;margin:4px 0;border-radius:6px;min-height:44px;color:var(--ex-muted)}
+#learnNav button:hover{background:#192a3d;color:var(--ex-ink)}#learnNav button[aria-current=page]{background:#203c3c;color:#d5eee5;font-weight:600}
+#learnMain{padding:28px 32px;scroll-padding:24px}
+#learnMain>h2,.learn-page-title h2{font-size:24px;font-weight:600;line-height:1.5;margin:0 0 8px}
+#learnMain>p,.learn-page-title>p{font-size:14px;max-width:75ch;color:var(--ex-muted);margin:0 0 24px}
+.learn-page-title{max-width:1200px;margin:0 auto 24px}.learn-course-layout{grid-template-columns:230px minmax(0,1fr);gap:32px;max-width:1200px;margin:auto;align-items:start}
+.learn-unit-outline{min-width:0;background:#101c2c;border-radius:var(--ex-radius);padding:12px}
+.learn-unit-outline summary{font-size:13px;color:#cbd8e7;padding:4px 4px 12px;cursor:pointer}
+.learn-unit-list{list-style:decimal-leading-zero;margin:0;padding-left:27px}.learn-unit-list li{font-size:12px;margin:1px 0;color:#9cafc7}
+.learn-unit-list button{font-size:13px;min-height:48px;padding:7px 8px;border-radius:5px;line-height:1.55}
+.learn-unit-list small{font-size:11px;line-height:1.5;color:#b3c4d8}.learn-unit-list button[aria-pressed=true]{background:#25413f;color:#e0f3ec}
+.learning-shell .learn-unit-list button{background:transparent;border:0;color:#c6d2e1}
+.learning-shell .learn-unit-list button:hover{background:#1b2c3e}
+.learning-shell .learn-unit-list button[aria-pressed=true]{background:#25413f;color:#e0f3ec}
+.learn-unit-content{padding:4px 0;min-width:0}.learn-unit-content h3{font-size:22px;font-weight:600;line-height:1.5;margin:0 0 8px}
+#learnMain .learn-unit-content>p{font-size:14px;margin:8px 0 16px;max-width:75ch}
+.learn-lesson-row{padding:15px 12px!important;gap:20px;border-color:var(--ex-line)!important;min-height:82px}
+.learn-lesson-row strong{font-size:15px;font-weight:600}.learn-lesson-row small{font-size:13px;line-height:1.75;color:var(--ex-muted);max-width:67ch}
+.learn-status{font-size:12px;color:var(--ex-accent)}
+#learnLessonList{max-width:1100px}.learn-field{font-size:13px;max-width:1000px}.learn-field input:not([type=range]),.learn-field select,.learn-field textarea{background:#132136;border-color:#435974;border-radius:6px;font-size:14px;min-height:42px;line-height:1.7}
+.learning-shell button,.learn-coach button,.learn-file-button{font-size:13px;background:#1a2b40;border-color:#425670;border-radius:6px}
+.learning-shell button:hover,.learn-coach button:hover{background:#263e53}.learning-shell button:disabled,.learn-coach button:disabled{opacity:.5;cursor:default}
+.learn-task-steps{gap:8px;margin:12px 0 20px}.learn-task-steps button{min-height:40px;color:#bdcddd;background:#152338}
+.learn-task-steps button[aria-pressed=true]{background:#284740;color:#e2f5ec;border-color:#678c82}
+.learn-trace-layout{gap:24px}.learn-code{background:#08121f;border-color:var(--ex-line);border-radius:6px;font-size:13px;max-height:440px!important;line-height:1.85}
+.learn-table{font-size:13px;margin:18px 0 24px}.learn-table th,.learn-table td{padding:11px 14px;border-color:var(--ex-line)}
+.learn-table th{background:#142237;color:#c5d8e4}.learn-table td{background:#0c1624b3}
+.learn-control-grid,#learnPitControls{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:0 24px;max-width:1100px}
+.learn-four-charts{gap:24px;max-width:1250px}.learn-four-charts>div{min-width:0;padding-top:12px;border-top:1px solid var(--ex-line)}
+.learn-four-charts h3{font-size:16px}.learn-four-charts canvas{height:270px;border-radius:6px}
+.learn-chart-wrap{max-width:1050px;height:340px}.learn-evidence-grid pre{background:#0a1524;border-radius:6px;line-height:1.8}
+.learn-button-row{margin:18px 0;gap:10px}.learn-muted{font-size:13px!important;color:var(--ex-muted)!important}
+.learn-empty{padding:24px;background:#142237;border-radius:var(--ex-radius)}
+#learnStorage{font-size:12px;padding:9px 24px;background:#0d1727f5;border-color:var(--ex-line);color:var(--ex-muted)}
+.reg-studio-head{display:flex;align-items:center;justify-content:space-between;padding:20px 18px 12px;gap:12px;border-top:1px solid var(--ex-line)}
+.reg-studio-head h2{margin:0;font-size:17px;font-weight:600}.reg-studio-head>span{font-size:12px;color:var(--ex-muted)}
+.reg-panes{display:grid;grid-template-columns:1fr 1fr;gap:18px;padding:0 18px 18px;min-width:0}
+.reg-pane{min-width:0}.reg-pane h3,.reg-timeline h3,.reg-calculation h3{margin:4px 0 6px;font-size:15px;font-weight:600}
+.reg-pane p,.reg-timeline p,.reg-calculation p{font-size:12px;line-height:1.8;margin:4px 0 12px;color:var(--ex-muted)}
+.reg-mode,.reg-presets{display:flex;flex-wrap:wrap;gap:6px;margin:10px 0}
+.reg-mode button,.reg-presets button,.reg-point-inputs button,#regMicro{background:#192a3e;border:1px solid #425670;border-radius:5px;color:#dce7f4;min-height:36px;font-size:12px;padding:6px 10px}
+.reg-mode button[aria-pressed=true]{background:#2b4842;border-color:#779b8e;color:#e7f7ee}
+#regSamples,#regContours{width:100%;height:240px;display:block;touch-action:none;border:1px solid var(--ex-line);border-radius:6px;cursor:crosshair}
+.reg-point-inputs{display:flex;flex-wrap:wrap;gap:8px;align-items:end;margin:12px 0}
+.reg-point-inputs label{font-size:12px;display:flex;flex-direction:column;gap:4px;color:var(--ex-muted);min-width:0}
+.reg-point-inputs input,.reg-point-inputs select{width:80px;min-height:36px;background:#142236;border:1px solid #425670;border-radius:5px;color:var(--ex-ink);font-size:13px;padding:5px 7px}
+.reg-point-inputs select{width:100px}.reg-point-inputs button{min-height:36px}
+.reg-timeline{padding:16px 18px;border-top:1px solid var(--ex-line)}.reg-timeline>div{display:flex;align-items:center;justify-content:space-between;gap:12px}
+.reg-timeline output{font-size:12px;color:var(--ex-gold);font-variant-numeric:tabular-nums}
+#regHistory{width:100%;height:32px;accent-color:var(--ex-gold)}#regLossHistory{display:block;width:100%;height:160px}
+.reg-calculation{padding:18px;border-top:1px solid var(--ex-line);background:#101c2b}.reg-calculation-heading{display:flex;align-items:center;justify-content:space-between;gap:12px}
+.reg-steps{display:grid;grid-template-columns:repeat(4,1fr);gap:8px;padding-left:22px;margin:18px 0;color:var(--ex-muted);font-size:12px}
+.reg-steps li{padding:8px 6px}.reg-steps li.active{background:#2a4841;color:#e5f3eb;border-radius:5px}
+#regCalculation dl{margin:0;display:grid;grid-template-columns:1fr 1fr;gap:10px 24px}
+#regCalculation dl>div{min-width:0;border-bottom:1px solid var(--ex-line);padding:7px 0}
+#regCalculation dt{font-size:12px;color:var(--ex-muted);margin-bottom:5px}#regCalculation dd{font:13px/1.8 Consolas,"Microsoft YaHei",monospace;margin:0;color:#e2eaf5;overflow-wrap:anywhere}
+#regCalculation>p{margin-top:14px;color:#d2dfec}#regStability{padding:12px;background:#172a37;border-radius:6px;color:#cfdfec}
+.reg-calculation summary{font-size:13px;color:var(--ex-accent);cursor:pointer;min-height:40px;padding:8px 0}.reg-calculation details p{font-size:13px}
+.reg-calculation a{color:var(--ex-accent)}
+.lab-shell[data-experiment=regression] .lab-aux-wrap{display:none}.lab-shell[data-experiment=regression] .lab-plot-wrap{height:370px}
+.lab-shell.experience-focused .lab-settings,.lab-shell.experience-focused .lab-explanation,.lab-shell.experience-focused .lab-license,.lab-shell.experience-focused #learnCoach{display:none!important}
+.lab-shell.experience-focused .lab-work{grid-template-columns:minmax(0,1fr);max-width:1350px}.lab-shell.experience-focused .lab-plot-wrap{height:min(65dvh,650px)}
+.lab-shell [hidden],#regressionStudio[hidden]{display:none!important}
+.lab-shell :focus-visible,.learning-shell :focus-visible,.reg-pane canvas:focus-visible{outline:2px solid var(--ex-gold);outline-offset:3px}
+.lab-shell[data-experiment=regression] .lab-chart-header strong{font-size:0}
+.lab-shell[data-experiment=regression] .lab-chart-header strong::after{content:'损失地形与优化轨迹';font-size:14px}
+@media(max-width:720px){.experience-view-menu>summary{display:flex;align-items:center;gap:8px;padding:10px 12px;min-height:44px;background:#152338;border-bottom:1px solid var(--ex-line);font-size:13px;color:var(--ex-accent);cursor:pointer}.experience-view-menu:not([open])>.lab-view-tools,.experience-view-menu:not([open])>.experience-view-options{display:none}.experience-process>div{display:none}.lab-mobile-jump{gap:6px}.lab-mobile-jump button{font-size:12px;padding:8px 5px}.lab-shell .lab-body .lab-intro{margin-bottom:12px}.lab-shell .lab-body .lab-question{font-size:15px}.lab-shell .lab-body .lab-data-label{margin-top:5px;font-size:11px}.lab-shell .experience-process{padding:8px 12px}.lab-shell .experience-process p{margin:0;font-size:13px}.lab-shell .lab-chart-header{padding:10px 12px}}
+@media(min-width:1700px){.lab-work{grid-template-columns:minmax(0,1fr) 330px}.lab-plot-wrap{height:500px}.lab-shell[data-experiment=regression] .lab-plot-wrap{height:420px}#learnMain{padding:32px 44px}}
+@media(max-width:1100px){.lab-work{grid-template-columns:minmax(0,1fr) 270px;gap:16px}.lab-settings{padding:16px}.lab-header{padding:12px 16px}.lab-header h1,.lab-header:has(#learnToggle) h1{font-size:18px}.lab-body{padding:16px}.experience-picker{padding:8px 16px}.reg-panes{grid-template-columns:1fr}.reg-pane+ .reg-pane{border-top:1px solid var(--ex-line);padding-top:14px}.learning-layout{grid-template-columns:170px minmax(0,1fr)}#learnMain{padding:24px}.learn-course-layout{grid-template-columns:205px minmax(0,1fr);gap:22px}.lab-header #learnToggle{display:none}.app .reader-content{padding:20px}}
+@media(max-width:800px){.lab-header{flex-wrap:wrap!important;gap:8px}.lab-header>div{order:-1;flex-basis:100%!important}.lab-header>div p{display:none}.lab-header button{flex:1;min-height:40px}.lab-settings{max-height:none;position:static}.lab-work{grid-template-columns:minmax(0,1fr) 250px}.lab-projection-label{margin-left:0}.lab-three-tag{width:100%}.learning-header{gap:12px}.learn-course-layout{grid-template-columns:180px minmax(0,1fr);gap:18px}.learn-lesson-row{padding:13px 4px!important}}
+@media(max-width:720px){.app .icon{min-width:44px;min-height:44px}.app .reader-content{padding:20px 18px 36px;font-size:16px}.app .stage-head h2{font-size:21px}.app .node-summary{font-size:17px}.lab-header{padding:10px 12px}.lab-header h1,.lab-header:has(#learnToggle) h1{font-size:17px}.lab-header button{font-size:12px!important;min-height:44px}.lab-header #learnToggle{display:inline-block}.experience-picker{padding:8px 12px;gap:8px;font-size:12px}.experience-picker select{max-width:100%;min-height:44px;font-size:14px}.experience-picker button{font-size:12px;max-width:84px;line-height:1.5;min-height:44px}.lab-body{padding:12px 12px 28px}.lab-work{display:block}.lab-intro{display:block;margin-bottom:14px}.lab-question{font-size:16px}.lab-data-label{font-size:11px;white-space:normal}.lab-settings{margin-top:16px;padding:18px 14px}.lab-controls{grid-template-columns:1fr;gap:16px}.lab-control{margin:0}.lab-control-top{font-size:14px}.lab-control input[type=range]{height:36px}.lab-control select{font-size:16px;min-height:44px}.lab-actions button{min-height:44px;font-size:14px}.lab-stat{font-size:13px;padding:10px 0}.lab-plot-wrap{height:320px}.lab-shell[data-experiment=regression] .lab-plot-wrap{height:300px}.lab-view-tools{padding:8px}.lab-view-tools button{min-width:44px;min-height:44px}.lab-view-tools .lab-three-tag{display:none}.lab-projection-label{flex:1}.lab-projection-label select{flex:1;max-width:100%;min-height:44px}.experience-view-options{gap:14px;justify-content:flex-start;padding:6px 10px}.experience-view-options label{min-height:36px}.lab-scene-note{font-size:13px;padding:12px}.lab-legend{font-size:12px;padding:10px 12px}.lab-event{font-size:14px;line-height:1.9;padding:12px}.lab-explanation{padding:20px 16px}.lab-explanation p{font-size:15px;line-height:1.9}.lab-mobile-jump{top:-12px;background:#101a29;min-height:54px}.lab-catalog-list{grid-template-columns:repeat(2,minmax(0,1fr))}.lab-catalog summary{font-size:14px}.lab-catalog-filters input{font-size:16px}.learn-coach summary{font-size:14px}.learn-tabs{gap:14px!important}.learn-tabs button{font-size:13px}.learn-coach p{font-size:15px}.learn-trace-layout{display:block}.learn-trace-layout .learn-code{margin-top:16px}.learning-header{padding:12px;gap:12px;flex-wrap:wrap}.learning-header h1{font-size:21px}.learning-header p{font-size:11px}.learning-header>span{width:auto;margin-left:auto;font-size:12px}.learning-header button{min-height:44px;font-size:12px;padding:8px 10px}.learning-layout{display:grid;grid-template-columns:minmax(0,1fr);grid-template-rows:auto minmax(0,1fr);overflow:hidden}#learnNav{display:flex;gap:6px;padding:8px 10px;border-right:0;border-bottom:1px solid var(--ex-line);overflow-x:auto}#learnNav button{width:auto;flex-shrink:0;font-size:13px;padding:8px 12px;min-height:44px;margin:0}#learnMain{padding:20px 16px;overflow:auto}#learnMain>h2,.learn-page-title h2{font-size:22px}#learnMain>p,.learn-page-title>p{font-size:15px;line-height:1.85;margin-bottom:20px}.learn-page-title{margin-bottom:16px}.learn-course-layout{display:block}.learn-unit-outline{margin-bottom:20px;padding:10px 12px}.learn-unit-outline summary{padding:4px;min-height:32px;font-size:14px}.learn-unit-list{display:block;padding-left:24px;margin-top:12px}.learn-unit-list button{font-size:14px;min-height:48px}.learn-unit-content h3{font-size:21px}.learn-unit-content>p{font-size:15px!important}.learn-lesson-row{gap:12px;min-height:88px;padding:15px 4px!important;align-items:flex-start}.learn-lesson-row strong{font-size:16px}.learn-lesson-row small{font-size:14px}.learn-status{font-size:12px;padding-top:3px}.learn-field{font-size:15px}.learn-field input:not([type=range]),.learn-field select,.learn-field textarea{font-size:16px;min-height:44px}.learn-control-grid,#learnPitControls{display:block}.learn-four-charts{grid-template-columns:1fr}.learn-four-charts canvas{height:260px}.learn-chart-wrap{height:290px}.learn-code{font-size:12px;max-height:340px!important}.learn-table{font-size:12px}.learn-table th,.learn-table td{padding:9px 7px}.learn-button-row>button{min-height:44px}.learn-muted{font-size:13px!important}#learnStorage{padding:8px 12px;font-size:11px;line-height:1.6}.reg-studio-head{padding:18px 12px 12px;display:block}.reg-studio-head h2{font-size:16px}.reg-studio-head>span{display:block;margin-top:4px}.reg-panes{padding:0 12px 16px;gap:16px;grid-template-columns:1fr}.reg-pane p,.reg-timeline p,.reg-calculation p{font-size:13px}.reg-mode button,.reg-presets button,.reg-point-inputs button,#regMicro{min-height:44px;font-size:13px}.reg-mode button{flex:1}.reg-point-inputs input,.reg-point-inputs select{min-height:44px;font-size:16px}.reg-point-inputs{gap:8px}.reg-point-inputs label{font-size:13px}.reg-calculation,.reg-timeline{padding:16px 12px}.reg-calculation-heading{align-items:flex-start}.reg-calculation-heading h3{font-size:15px}.reg-steps{font-size:12px;gap:4px;padding-left:20px}.reg-steps li{padding:8px 1px}#regCalculation dl{grid-template-columns:1fr;gap:0}#regCalculation dt{font-size:13px}#regCalculation dd{font-size:13px}#regSamples,#regContours{height:250px}.reg-timeline>div{display:block}.reg-timeline output{display:block;margin:6px 0}.lab-shell.experience-focused .lab-plot-wrap{height:55dvh}}
+@media(orientation:landscape) and (max-height:520px){.lab-header>div{order:0;flex-basis:auto!important}.lab-header #learnToggle,.lab-header #experienceFocus{display:none}.lab-header button{flex:0}.lab-header{flex-wrap:nowrap!important;padding:8px 12px}.lab-header h1{font-size:16px}.lab-body{padding:12px}.lab-work{display:grid;grid-template-columns:minmax(0,1fr) 240px;gap:12px}.lab-plot-wrap,.lab-shell[data-experiment=regression] .lab-plot-wrap{height:300px}.lab-settings{margin-top:0}.lab-mobile-jump{display:none}.learning-header p{display:none}.learning-header{padding:8px 12px}.reg-panes{grid-template-columns:1fr}.learning-layout{grid-template-rows:auto minmax(0,1fr)}}
+@media(prefers-reduced-motion:reduce){*,*::before,*::after{scroll-behavior:auto!important}.lab-shell *,.learning-shell *{transition:none!important;animation:none!important}}

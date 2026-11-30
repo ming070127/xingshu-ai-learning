@@ -1,0 +1,64 @@
+/* 追加内容沿用发布版的阅读卡、路线、实验壳和星河纹理。 */
+.expand-lesson{margin-block:12px}
+.expand-lesson>h3{margin:.15em 0 .4em}
+.expand-lesson>p{margin:.4em 0}
+.expand-lesson details{border-top:1px solid #8da4c037;margin-top:10px;padding-top:8px}
+.expand-lesson summary{cursor:pointer;color:#c8e8dc}
+.course-connections{margin-block:12px;border-top:1px solid #8da4c037}
+.course-connections>summary{min-height:44px;padding-block:10px;box-sizing:border-box;cursor:pointer;color:#c8e8dc}
+.course-connections>.related-button{margin-block-end:6px}
+.related-button .connection-context{color:#c1d2e1}
+.expand-lesson details p{line-height:1.7;overflow-wrap:anywhere}
+.expand-lesson textarea{display:block;width:100%;font:inherit;color:inherit;background:#101d2b;padding:8px;border:1px solid #718cae66;border-radius:5px}
+.expand-steps{display:flex;gap:6px;flex-wrap:wrap;margin:8px 0 10px}
+.expand-steps>span{flex:1 1 84px;min-width:0;font-size:.77rem;padding:5px 7px;border:1px solid #8da4c049;border-radius:5px;background:#0a1626ab}
+.expand-steps b{color:#d8b77c}
+.expand-lesson[aria-label] .btn{white-space:normal;text-align:left}
+.reader-content .route-item,.expand-project-list .route-item{
+ display:flex;align-items:center;justify-content:space-between;gap:10px;width:100%;text-align:left;
+ color:inherit;background:#0918278f;border:1px solid #8da4c049;padding:12px;border-radius:6px;margin:8px 0;
+}
+.reader-content .route-item:hover,.expand-project-list .route-item:hover{border-color:#94cabb;background:#163144}
+.route-item strong,.route-item small{display:block}
+.route-item small{color:#b8c9dc;line-height:1.4;margin-top:3px}
+#courseWorkbench{background:var(--surface-dust),linear-gradient(#0a1221a8,#0a1221e8),var(--galactic-atlas) top center/cover}
+#courseWorkbench .lab-header{background-image:linear-gradient(90deg,#0a1426d9,#0a1426bd),var(--galactic-atlas);background-position:center;background-size:cover}
+#courseWorkbench .lab-header p{margin:.2em 0 0;color:#b5c7db}
+#courseWorkbench .course-workbody{width:100%;max-width:1300px;margin-inline:auto}
+#courseHost,#courseTaskChoice{min-width:0}
+#courseHost{min-height:140px}
+#courseHost svg[role="img"]{width:100%;height:auto;display:block;fill:initial;stroke:none;min-height:120px;max-width:100%}
+#courseHost .ml-scatter{aspect-ratio:440/360}
+#courseHost .ml-scatter-visual{min-width:0}
+#courseWorkbench .lab-body>nav{padding-block:10px 24px}
+#courseWorkbench .ml-evidence,#courseWorkbench .ml-task,#courseWorkbench .ml-metrics,#courseWorkbench .cr-lab{
+ background:linear-gradient(100deg,#0a1426e6,#111d30ee 25%,#111d30ed 75%,#0b1732bd),var(--galactic-atlas) center/cover;
+ border-color:#8196b34d;border-radius:8px;
+}
+#courseWorkbench .ml-lesson h2{font-size:clamp(1.3rem,3vw,1.8rem)}
+#courseWorkbench .ml-scatter-lesson>.ml-links{order:8}
+#courseWorkbench .companion{border-bottom:1px solid #8196b34d;padding-bottom:14px;margin-bottom:14px}
+#courseWorkbench .actions,#courseWorkbench .param{display:flex;flex-wrap:wrap;gap:8px}
+#courseWorkbench .time-track{display:flex;gap:8px;flex-wrap:wrap;margin:12px 0}
+#courseWorkbench .time-track>div{flex:1 1 96px;border:1px solid #617c9b66;border-radius:6px;padding:10px;background:#101e30}
+#courseWorkbench .time-track b,#courseWorkbench .time-track small{display:block}
+#courseWorkbench .time-track .available{background:#193d38;border-color:#639f95}
+#courseWorkbench .dual-chart{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:12px}
+#courseWorkbench .dual-chart figure{margin:0;background:#0b1727;padding:10px;border-radius:6px}
+#courseWorkbench .dual-chart svg{width:100%;display:block}
+#courseWorkbench .dual-chart text{fill:#dee9f5;font-size:10px}
+#courseWorkbench .cr-evidence [data-paragraph]:focus{outline:2px solid #afd9d0;outline-offset:6px}
+#courseWorkbench .cr-lab textarea,#courseWorkbench .cr-lab select,#courseWorkbench .cr-lab input{max-width:100%}
+#courseWorkbench [hidden]{display:none!important}
+#mobileProjects{min-width:0}
+#mobileProjects span{white-space:nowrap}
+@media(max-width:900px){.top-actions .nebula-project-top{display:none}}
+@media(max-width:720px){
+ body:has(.phone-offline) .mobile-nav{grid-template-columns:repeat(5,minmax(0,1fr))}
+ #mobileProjects span{font-size:clamp(.59rem,2.5vw,.75rem)}
+ #courseWorkbench .lab-header{gap:7px;padding:10px 12px}
+ #courseWorkbench .lab-header .lab-runtime{display:none}
+ #courseWorkbench .study-references{padding:12px;margin-top:12px}
+ #courseWorkbench .dual-chart{grid-template-columns:minmax(0,1fr)}
+ #courseWorkbench .ml-scatter-lesson>p:not(.ml-scatter-instruction){order:7}
+}

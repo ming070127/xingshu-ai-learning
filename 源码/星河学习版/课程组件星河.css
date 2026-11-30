@@ -1,0 +1,148 @@
+#learningHub {
+  --course-star-cluster:
+    radial-gradient(circle at 81% 26%, #f2eeff 0 1px, #9dbbff97 1.6px, transparent 3.6px),
+    radial-gradient(circle at 93% 57%, #d4e7ff 0 .8px, #869fff79 1.3px, transparent 2.8px),
+    radial-gradient(circle at 70% 63%, #d5d9ffae 0 .8px, transparent 1.8px),
+    radial-gradient(circle at 76% 43%, #a5c9ffaa 0 .6px, transparent 1.5px),
+    radial-gradient(circle at 86% 72%, #e3c7ffbb 0 .8px, transparent 1.7px),
+    radial-gradient(circle at 96% 31%, #a6c7ff8e 0 .7px, transparent 1.6px);
+  --course-compact-shade: linear-gradient(101deg, #0c1728fa 10%, #0c1728ed 41%, #1522438a 100%);
+}
+
+/* Let every control keep its own sky when a parent surface moves or scrolls. */
+#learningHub :is(#learnNav > button, .learning-header button, .learn-unit-outline > summary,
+  .learn-unit-list button, .learn-unit-content > button:not(.learn-lesson-row), .learn-status) {
+  background: var(--course-star-cluster), var(--course-compact-shade),
+    var(--experience-sky) right var(--course-crop, 36%) / cover no-repeat #111c32;
+  border: 1px solid #91a6d54f;
+  color: #e0eafd;
+}
+
+#learningHub .learn-unit-outline > summary {
+  min-height: 44px;
+  padding: 8px 10px;
+  border-radius: 6px;
+}
+
+#learningHub .learn-unit-list li {
+  margin-block: 5px;
+}
+
+#learningHub .learn-unit-list button {
+  min-height: 48px;
+  padding-inline: 9px 20px;
+}
+
+#learningHub :is(.learn-unit-list li, #learnNav > button):nth-of-type(even) {
+  --course-crop: 68%;
+}
+
+#learningHub :is(.learn-unit-list button, #learnNav > button):is([aria-pressed="true"], [aria-current="page"]) {
+  --course-compact-shade: linear-gradient(100deg, #113333fb 18%, #123c42e8 63%, #174e576a 100%);
+  border-color: #88dfcaab;
+  color: #edfff9;
+}
+
+#learningHub :is(.learn-unit-list button, #learnNav > button):is([aria-pressed="true"], [aria-current="page"]) small {
+  color: #c1ebdf;
+}
+
+#learningHub :is(.learn-page-title, .learn-unit-content) {
+  border: 1px solid #849ac763;
+  border-radius: 10px;
+  background: var(--course-star-cluster), var(--surface-dust) center top / 400px 400px,
+    linear-gradient(106deg, #0d1727 8%, #0d1727ed 44%, #111c35af 71%, #10234270),
+    var(--experience-sky) right top / min(100%, 900px) auto no-repeat #0d1727;
+  padding: clamp(14px, 2vw, 24px);
+}
+
+#learningHub .learn-page-title > p {
+  margin-bottom: 0;
+}
+
+#learningHub .learn-unit-content h3 {
+  margin-top: 0;
+}
+
+#learningHub .learn-unit-content .learn-inline {
+  background: var(--course-star-cluster), linear-gradient(105deg, #0d2231f7, #173853ba),
+    var(--experience-sky) right 52% / cover !important;
+  border: 1px solid #87b7c574 !important;
+  border-radius: 5px;
+  display: inline-block !important;
+  margin-block: 3px;
+  padding: 2px 7px !important;
+  text-underline-offset: 3px;
+}
+
+#learningHub .learn-unit-content > .learn-muted + p,
+#learningHub .learning-header > #learnTotal {
+  border: 1px solid #7895bc58;
+  border-radius: 6px;
+  background: var(--course-star-cluster), linear-gradient(104deg, #12253bf7 12%, #12253be6 58%, #16274995),
+    var(--experience-sky) right 70% / cover #111b30;
+  padding: 5px 10px;
+}
+
+#learningHub > footer {
+  background: var(--course-star-cluster), linear-gradient(90deg, #0e1827 22%, #0e1827d9 72%, #14213e91),
+    var(--experience-sky) right 60% / min(100%, 540px) auto no-repeat #0e1827;
+}
+
+#learningHub .learn-unit-content > .learn-lesson-row {
+  /* The original list reset marks these three properties as important. */
+  background: var(--course-star-cluster),
+    linear-gradient(100deg, #101b30fa 8%, #101b30f5 36%, #151d3ab3 64%, #14213b60),
+    var(--experience-sky) right var(--course-crop, 40%) / min(100%, 560px) auto no-repeat #101b30 !important;
+  border: 1px solid #8095c568 !important;
+  border-radius: 8px !important;
+  margin-block: 8px;
+  padding: 12px 14px !important;
+  align-items: center;
+}
+
+#learningHub .learn-unit-content > .learn-lesson-row:nth-of-type(even) {
+  --course-crop: 68%;
+}
+
+#learningHub .learn-unit-content .learn-status {
+  --course-compact-shade: linear-gradient(103deg, #143337f5, #16474ab8);
+  flex: none;
+  border-color: #7ed7c28f;
+  border-radius: 5px;
+  color: #e0fff4;
+  padding: 5px 13px 5px 8px;
+}
+
+#learningHub :is(#learnNav button, .learning-header button, .learn-unit-outline > summary,
+  .learn-unit-content button, .learn-unit-list button):focus-visible {
+  outline: 2px solid #f6db9f;
+  outline-offset: 2px;
+}
+
+#learningHub :is(#learnNav button, .learning-header button, .learn-unit-outline > summary,
+  .learn-unit-content button, .learn-unit-list button):active {
+  box-shadow: inset 0 0 0 1px #c1f6e7c9;
+}
+
+@media (hover: hover) {
+  #learningHub :is(#learnNav button, .learning-header button, .learn-unit-outline > summary,
+    .learn-unit-content button, .learn-unit-list button):hover {
+    border-color: #a2e2da !important;
+  }
+
+  #learningHub .learn-lesson-row:hover .learn-status {
+    border-color: #b4f4e5;
+  }
+}
+
+@media (max-width: 720px) {
+  #learningHub .learn-unit-content > .learn-lesson-row {
+    gap: 8px;
+    padding: 10px !important;
+  }
+
+  #learningHub .learn-unit-content .learn-status {
+    padding-inline: 6px 10px;
+  }
+}

@@ -1,0 +1,263 @@
+/* 星河只出现在周边留白；中心保留暗色观察窗，层位低于所有科学图形。 */
+.lab-plot-wrap::before{content:"";position:absolute;inset:0;z-index:-1;pointer-events:none;background-image:var(--galactic-atlas);background-position:center;background-size:100% 100%;opacity:.78;mask-image:radial-gradient(ellipse 48% 75% at 50% 48%,transparent 0%,transparent 52%,#000a 78%,#000 100%);-webkit-mask-image:radial-gradient(ellipse 48% 75% at 50% 48%,transparent 0%,transparent 52%,#000a 78%,#000 100%)}
+.lab-plot-wrap{box-shadow:inset 0 0 40px 2px #02061180}
+.galactic-frame{position:absolute;inset:7px;z-index:2;pointer-events:none;border-radius:5px;box-shadow:inset 0 0 0 1px #adbcda29,0 0 0 1px #080d1766}
+.galactic-frame svg{display:block;width:100%;height:100%;overflow:visible}
+.galactic-frame .frame-rule{stroke:#d0dcf0;stroke-opacity:.5;stroke-width:.8;fill:none;vector-effect:non-scaling-stroke}
+.galactic-frame .frame-constellation{stroke:#a3bfe4;stroke-opacity:.4;stroke-width:.7;fill:none;vector-effect:non-scaling-stroke}
+.galactic-frame .frame-star{fill:#e3eafa;fill-opacity:.82;stroke:none}
+.galactic-frame .frame-diamond{stroke:#d6c6ed;stroke-opacity:.7;stroke-width:.8;fill:#a7b6e838;vector-effect:non-scaling-stroke}
+.lab-visual{border-color:#a4b3d05c;box-shadow:0 20px 44px -26px #000e,inset 0 1px 0 #eff3ff12}
+.cosmic-panel{position:relative;isolation:isolate}
+.study-transport.cosmic-panel,.lab-experiment-caption.cosmic-panel,.experience-view-menu,.lab-settings.cosmic-panel,.lab-terrain-scale.cosmic-panel,.lab-scene-note.cosmic-panel,.lab-legend.cosmic-panel{background-image:linear-gradient(100deg,#08101da8,#0a1322a3 55%,#0b1525ad),var(--galactic-atlas);background-size:100% 100%,cover;background-position:center,center 24%;background-repeat:no-repeat}
+.lab-experiment-caption.cosmic-panel .lab-chart-header,.lab-experiment-caption.cosmic-panel .experience-process{background:transparent}
+.experience-view-menu>summary.cosmic-panel{background:transparent}
+.study-transport.cosmic-panel{background-position:center,center 18%}
+.lab-settings.cosmic-panel{background-size:100% 100%,auto 100%;background-position:center,10% center}
+.lab-terrain-scale.cosmic-panel,.lab-legend.cosmic-panel{background-position:center,center 78%}
+.lab-scene-note.cosmic-panel{background-position:center,center 64%}
+.panel-cosmos{position:absolute;inset:0;z-index:4;display:block;pointer-events:none;border-radius:inherit;overflow:hidden;box-shadow:inset 0 0 0 1px #a8b9d044}
+.panel-cosmos::before{content:"";position:absolute;inset:0;padding:6px;border-radius:inherit;background:var(--galactic-atlas) center/100% 100%;opacity:.85;mask:linear-gradient(#000 0 0) content-box,linear-gradient(#000 0 0);mask-composite:exclude;-webkit-mask:linear-gradient(#000 0 0) content-box,linear-gradient(#000 0 0);-webkit-mask-composite:xor}
+.panel-cosmos::after{content:"";position:absolute;inset:3px;border:1px solid #b4c9e62b;border-radius:inherit;pointer-events:none}
+.panel-cosmos>svg{position:absolute;width:70px;height:10px;fill:#e6eefa;stroke:#a8bfe1;stroke-width:.6;stroke-opacity:.56;opacity:.66;pointer-events:none}
+.panel-cosmos>svg path{fill:none;vector-effect:non-scaling-stroke}
+.panel-cosmos>svg:first-child{top:2px;right:5px}.panel-cosmos>svg:last-child{bottom:2px;left:5px;transform:rotate(180deg)}
+.lab-settings.cosmic-panel{padding:24px 22px;border-color:#a1b6d34d}
+.study-transport.cosmic-panel{padding-top:15px;padding-bottom:15px}
+.lab-experiment-caption .lab-chart-header{padding-top:15px}.lab-experiment-caption .experience-process{padding-bottom:15px}
+.lab-terrain-scale.cosmic-panel,.lab-scene-note.cosmic-panel,.lab-legend.cosmic-panel{padding-top:14px;padding-bottom:14px}
+.experience-view-menu.cosmic-panel>summary{padding-top:12px;padding-bottom:12px}
+.lab-terrain-scale .panel-cosmos>svg,.lab-legend .panel-cosmos>svg{opacity:.42;width:60px;height:9px}
+@media(max-width:720px){.panel-cosmos::before{padding:4px;opacity:.65}.panel-cosmos::after{inset:2px}.panel-cosmos>svg{width:50px;height:8px;opacity:.4}.lab-settings.cosmic-panel{padding:22px 18px}.study-transport.cosmic-panel{padding-block:13px}}
+@media(max-width:720px){.lab-plot-wrap::before{background-size:100% 100%;opacity:.58;mask-image:radial-gradient(ellipse 58% 65% at 50% 52%,transparent 0%,transparent 52%,#000b 83%,#000 100%);-webkit-mask-image:radial-gradient(ellipse 58% 65% at 50% 52%,transparent 0%,transparent 52%,#000b 83%,#000 100%)}.galactic-frame{inset:5px}.galactic-frame .frame-constellation{stroke-opacity:.24}}
+/* Continuous reading surfaces, with quiet centers and constellation edges. */
+.reg-studio-head.cosmic-panel,.reg-pane.cosmic-panel,.reg-timeline.cosmic-panel,
+.lab-shell .reg-calculation.cosmic-panel,.study-guide.cosmic-panel,
+.lab-explanation.cosmic-panel,.study-references.cosmic-panel{
+ background-color:#0b1422;
+ background-image:linear-gradient(100deg,#08101dd9,#0a1322e8 48%,#0b1525cf),var(--galactic-atlas);
+ background-size:100% 100%,cover;background-position:center;
+ color:#dde7f2;border-color:#8da4c044;
+}
+.reg-panes{gap:18px;padding:18px}
+.reg-pane.cosmic-panel{padding:20px;min-width:0;border:1px solid #8da4c044;border-radius:6px}
+.reg-studio-head.cosmic-panel{padding:22px}
+.reg-timeline.cosmic-panel,.reg-calculation.cosmic-panel{margin:0 18px 18px;border:1px solid #8da4c044;border-radius:6px;padding:24px}
+.reg-calculation h3{color:#e2eaf5}
+.reg-calculation #regCalculation dt,.reg-calculation #regCalculation>p,.reg-calculation details p{color:#afbed0}
+.reg-calculation #regCalculation dd{color:#e0e9f3}
+.reg-calculation #regCalculation dl>div{border-color:#8196b33b}
+.reg-calculation .reg-steps li{color:#a9bbce;border-color:#8196b34d}
+.reg-calculation .reg-steps li.active{color:#b9e5d6;border-color:#b9e5d6}
+.reg-calculation #regStability{background:#172e3ad9;color:#c4dfeb}
+.reg-calculation details summary,.reg-calculation a{color:#b9dfd3}
+.reg-calculation #regMicro{background:#223345;color:#edf3fa;border-color:#7992ad;box-shadow:inset 0 1px #ffffff14}
+.reg-calculation #regMicro:hover{background:#30475a;color:#fff}
+.study-guide.cosmic-panel,.lab-explanation.cosmic-panel,.study-references.cosmic-panel{padding:28px; margin-top:24px;border:1px solid #8da4c044;border-radius:8px}
+.lab-aux-wrap{overflow:hidden;flex:none}
+#labAux{width:100%;height:100%;object-fit:contain}
+@media(max-width:720px){.reg-panes{padding:12px;gap:12px}.reg-pane.cosmic-panel{padding:16px}.reg-timeline.cosmic-panel,.lab-shell .reg-calculation.cosmic-panel{margin:0 12px 12px;padding:18px 16px}.study-guide.cosmic-panel,.lab-explanation.cosmic-panel,.study-references.cosmic-panel{padding:22px 18px}}
+/* Shared galaxy surfaces: star clusters at the edges, quiet centers for reading. */
+:root{--surface-stars:url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 1000 700' preserveAspectRatio='none'%3E%3Cg fill='none' stroke='%23b4c9e5' stroke-width='1' opacity='.42'%3E%3Cpath d='M12 64V12h84M904 12h84v52M12 636v52h84M904 688h84v-52M25 115l24-35 26 18 27-46 26 18M975 115l-24-35-26 18-27-46-26 18M25 585l24 35 26-18 27 46 26-18M975 585l-24 35-26-18-27 46-26-18'/%3E%3C/g%3E%3Cg fill='%23e2ecfa' opacity='.8'%3E%3Ccircle cx='25' cy='115' r='2'/%3E%3Ccircle cx='49' cy='80' r='2.5'/%3E%3Ccircle cx='75' cy='98' r='1.8'/%3E%3Ccircle cx='102' cy='52' r='2.7'/%3E%3Ccircle cx='975' cy='115' r='2'/%3E%3Ccircle cx='951' cy='80' r='2.5'/%3E%3Ccircle cx='925' cy='98' r='1.8'/%3E%3Ccircle cx='898' cy='52' r='2.7'/%3E%3Ccircle cx='25' cy='585' r='2'/%3E%3Ccircle cx='49' cy='620' r='2.5'/%3E%3Ccircle cx='102' cy='648' r='2.7'/%3E%3Ccircle cx='975' cy='585' r='2'/%3E%3Ccircle cx='951' cy='620' r='2.5'/%3E%3Ccircle cx='898' cy='648' r='2.7'/%3E%3C/g%3E%3C/svg%3E")}
+.app .rail,.app .reader,.app .reader-nav,.app .topbar,.app .footer,
+.learning-shell #learnMain,.learning-shell #learnNav,.learning-shell .learning-header,.learn-unit-outline,
+.lab-header,.experience-picker,.experience-view-options,.lab-event,.lab-catalog,.lab-license{
+ background-color:#0a1220;
+ background-image:var(--surface-stars),linear-gradient(90deg,#08101a59,#091320e8 24%,#091320e8 76%,#08101a59),var(--galactic-atlas);
+ background-size:100% auto,100% 100%,100% auto;background-position:top center,center,top center;background-repeat:repeat-y,no-repeat,repeat-y;
+ box-shadow:inset 0 0 0 1px #a6bfdf38,inset 0 0 0 5px #050b1540;
+}
+/* Compact bars use a calm strip of the same sky, with no crowded constellations. */
+.app .reader-nav,.app .topbar,.app .footer,.learning-header,.lab-header,.experience-picker{
+ background-image:linear-gradient(90deg,#08101a99,#091320df 28%,#091320df 72%,#08101a99),var(--galactic-atlas);
+ background-size:100% 100%,cover;
+}
+@media(max-width:720px){.app .reader,.app .rail,#learnMain,#learnNav{background-image:var(--surface-stars),linear-gradient(90deg,#08101a80,#091320ed 18%,#091320ed 82%,#08101a80),var(--galactic-atlas)}}
+
+/* Quiet star dust extends the edge galaxies into the reading centers. */
+:root{--surface-dust:url("data:image/svg+xml,%3Csvg%20xmlns%3D'http%3A%2F%2Fwww.w3.org%2F2000%2Fsvg'%20width%3D'600'%20height%3D'600'%20viewBox%3D'0%200%20600%20600'%3E%3Cdefs%3E%3CradialGradient%20id%3D'h'%3E%3Cstop%20stop-color%3D'%237186b6'%20stop-opacity%3D'.12'%2F%3E%3Cstop%20offset%3D'1'%20stop-color%3D'%237186b6'%20stop-opacity%3D'0'%2F%3E%3C%2FradialGradient%3E%3C%2Fdefs%3E%3Cellipse%20cx%3D'340'%20cy%3D'280'%20rx%3D'205'%20ry%3D'100'%20fill%3D'url(%23h)'%20transform%3D'rotate(-28%20340%20280)'%2F%3E%3Cg%20fill%3D'%23c9dbf5'%3E%3Ccircle%20cx%3D'291.7'%20cy%3D'526.1'%20r%3D'0.54'%20opacity%3D'0.36'%2F%3E%3Ccircle%20cx%3D'172.1'%20cy%3D'589.2'%20r%3D'0.42'%20opacity%3D'0.50'%2F%3E%3Ccircle%20cx%3D'232.1'%20cy%3D'138.6'%20r%3D'0.55'%20opacity%3D'0.23'%2F%3E%3Ccircle%20cx%3D'275.9'%20cy%3D'60.1'%20r%3D'0.81'%20opacity%3D'0.29'%2F%3E%3Ccircle%20cx%3D'133.6'%20cy%3D'361.5'%20r%3D'0.39'%20opacity%3D'0.40'%2F%3E%3Ccircle%20cx%3D'420.7'%20cy%3D'277.9'%20r%3D'0.66'%20opacity%3D'0.20'%2F%3E%3Ccircle%20cx%3D'509.6'%20cy%3D'232.7'%20r%3D'0.64'%20opacity%3D'0.34'%2F%3E%3Ccircle%20cx%3D'290.2'%20cy%3D'490.6'%20r%3D'1.11'%20opacity%3D'0.25'%2F%3E%3Ccircle%20cx%3D'91.4'%20cy%3D'485.7'%20r%3D'0.89'%20opacity%3D'0.16'%2F%3E%3Ccircle%20cx%3D'280.6'%20cy%3D'559.4'%20r%3D'0.79'%20opacity%3D'0.15'%2F%3E%3Ccircle%20cx%3D'411.9'%20cy%3D'193.7'%20r%3D'0.87'%20opacity%3D'0.31'%2F%3E%3Ccircle%20cx%3D'102.4'%20cy%3D'171.8'%20r%3D'0.59'%20opacity%3D'0.15'%2F%3E%3Ccircle%20cx%3D'405.4'%20cy%3D'52.7'%20r%3D'0.49'%20opacity%3D'0.33'%2F%3E%3Ccircle%20cx%3D'159.9'%20cy%3D'493.0'%20r%3D'1.11'%20opacity%3D'0.40'%2F%3E%3Ccircle%20cx%3D'386.5'%20cy%3D'300.8'%20r%3D'0.60'%20opacity%3D'0.31'%2F%3E%3Ccircle%20cx%3D'427.8'%20cy%3D'455.0'%20r%3D'0.69'%20opacity%3D'0.45'%2F%3E%3Ccircle%20cx%3D'444.8'%20cy%3D'476.3'%20r%3D'0.41'%20opacity%3D'0.43'%2F%3E%3Ccircle%20cx%3D'345.5'%20cy%3D'282.2'%20r%3D'0.56'%20opacity%3D'0.38'%2F%3E%3Ccircle%20cx%3D'298.7'%20cy%3D'412.0'%20r%3D'1.09'%20opacity%3D'0.31'%2F%3E%3Ccircle%20cx%3D'169.0'%20cy%3D'255.2'%20r%3D'1.01'%20opacity%3D'0.40'%2F%3E%3Ccircle%20cx%3D'165.4'%20cy%3D'67.9'%20r%3D'0.50'%20opacity%3D'0.37'%2F%3E%3Ccircle%20cx%3D'260.0'%20cy%3D'112.2'%20r%3D'0.59'%20opacity%3D'0.21'%2F%3E%3Ccircle%20cx%3D'449.1'%20cy%3D'1.3'%20r%3D'0.53'%20opacity%3D'0.19'%2F%3E%3Ccircle%20cx%3D'513.1'%20cy%3D'287.5'%20r%3D'0.78'%20opacity%3D'0.40'%2F%3E%3Ccircle%20cx%3D'246.9'%20cy%3D'73.9'%20r%3D'0.69'%20opacity%3D'0.27'%2F%3E%3Ccircle%20cx%3D'359.5'%20cy%3D'187.6'%20r%3D'0.95'%20opacity%3D'0.15'%2F%3E%3Ccircle%20cx%3D'391.2'%20cy%3D'596.7'%20r%3D'1.14'%20opacity%3D'0.39'%2F%3E%3Ccircle%20cx%3D'229.3'%20cy%3D'105.3'%20r%3D'1.08'%20opacity%3D'0.38'%2F%3E%3Ccircle%20cx%3D'470.7'%20cy%3D'512.8'%20r%3D'0.81'%20opacity%3D'0.38'%2F%3E%3Ccircle%20cx%3D'510.8'%20cy%3D'170.1'%20r%3D'0.40'%20opacity%3D'0.46'%2F%3E%3Ccircle%20cx%3D'388.5'%20cy%3D'417.1'%20r%3D'0.95'%20opacity%3D'0.29'%2F%3E%3Ccircle%20cx%3D'206.7'%20cy%3D'537.6'%20r%3D'0.68'%20opacity%3D'0.37'%2F%3E%3Ccircle%20cx%3D'297.2'%20cy%3D'213.6'%20r%3D'0.49'%20opacity%3D'0.49'%2F%3E%3Ccircle%20cx%3D'129.3'%20cy%3D'415.3'%20r%3D'0.52'%20opacity%3D'0.21'%2F%3E%3Ccircle%20cx%3D'232.5'%20cy%3D'410.4'%20r%3D'0.92'%20opacity%3D'0.15'%2F%3E%3Ccircle%20cx%3D'511.4'%20cy%3D'126.5'%20r%3D'0.74'%20opacity%3D'0.35'%2F%3E%3Ccircle%20cx%3D'323.2'%20cy%3D'452.3'%20r%3D'0.57'%20opacity%3D'0.18'%2F%3E%3Ccircle%20cx%3D'516.2'%20cy%3D'211.0'%20r%3D'0.78'%20opacity%3D'0.27'%2F%3E%3Ccircle%20cx%3D'259.8'%20cy%3D'90.5'%20r%3D'0.74'%20opacity%3D'0.34'%2F%3E%3Ccircle%20cx%3D'84.0'%20cy%3D'564.5'%20r%3D'0.61'%20opacity%3D'0.46'%2F%3E%3Ccircle%20cx%3D'219.6'%20cy%3D'190.1'%20r%3D'0.54'%20opacity%3D'0.44'%2F%3E%3Ccircle%20cx%3D'156.3'%20cy%3D'214.2'%20r%3D'0.80'%20opacity%3D'0.33'%2F%3E%3Ccircle%20cx%3D'170.0'%20cy%3D'575.1'%20r%3D'1.10'%20opacity%3D'0.37'%2F%3E%3Ccircle%20cx%3D'397.6'%20cy%3D'132.5'%20r%3D'0.92'%20opacity%3D'0.46'%2F%3E%3Ccircle%20cx%3D'188.8'%20cy%3D'310.6'%20r%3D'0.86'%20opacity%3D'0.27'%2F%3E%3Ccircle%20cx%3D'134.9'%20cy%3D'88.6'%20r%3D'0.96'%20opacity%3D'0.20'%2F%3E%3Ccircle%20cx%3D'482.7'%20cy%3D'423.0'%20r%3D'1.14'%20opacity%3D'0.23'%2F%3E%3Ccircle%20cx%3D'314.5'%20cy%3D'336.7'%20r%3D'0.98'%20opacity%3D'0.33'%2F%3E%3Ccircle%20cx%3D'222.3'%20cy%3D'57.3'%20r%3D'1.13'%20opacity%3D'0.15'%2F%3E%3Ccircle%20cx%3D'316.1'%20cy%3D'342.4'%20r%3D'0.68'%20opacity%3D'0.32'%2F%3E%3Ccircle%20cx%3D'475.5'%20cy%3D'472.0'%20r%3D'0.70'%20opacity%3D'0.20'%2F%3E%3Ccircle%20cx%3D'184.6'%20cy%3D'546.4'%20r%3D'1.10'%20opacity%3D'0.39'%2F%3E%3Ccircle%20cx%3D'238.0'%20cy%3D'71.4'%20r%3D'0.77'%20opacity%3D'0.39'%2F%3E%3Ccircle%20cx%3D'359.6'%20cy%3D'565.7'%20r%3D'0.69'%20opacity%3D'0.19'%2F%3E%3Ccircle%20cx%3D'81.2'%20cy%3D'275.8'%20r%3D'0.97'%20opacity%3D'0.34'%2F%3E%3Ccircle%20cx%3D'222.1'%20cy%3D'431.8'%20r%3D'0.76'%20opacity%3D'0.18'%2F%3E%3Ccircle%20cx%3D'218.0'%20cy%3D'28.7'%20r%3D'0.49'%20opacity%3D'0.32'%2F%3E%3Ccircle%20cx%3D'298.8'%20cy%3D'67.7'%20r%3D'0.43'%20opacity%3D'0.38'%2F%3E%3Ccircle%20cx%3D'465.4'%20cy%3D'541.9'%20r%3D'1.12'%20opacity%3D'0.35'%2F%3E%3Ccircle%20cx%3D'203.6'%20cy%3D'0.8'%20r%3D'0.93'%20opacity%3D'0.36'%2F%3E%3Ccircle%20cx%3D'345.6'%20cy%3D'477.7'%20r%3D'0.52'%20opacity%3D'0.24'%2F%3E%3Ccircle%20cx%3D'237.6'%20cy%3D'314.6'%20r%3D'1.12'%20opacity%3D'0.20'%2F%3E%3Ccircle%20cx%3D'203.8'%20cy%3D'169.1'%20r%3D'0.59'%20opacity%3D'0.47'%2F%3E%3Ccircle%20cx%3D'485.2'%20cy%3D'237.1'%20r%3D'0.68'%20opacity%3D'0.47'%2F%3E%3Ccircle%20cx%3D'263.5'%20cy%3D'476.9'%20r%3D'0.45'%20opacity%3D'0.20'%2F%3E%3Ccircle%20cx%3D'488.7'%20cy%3D'167.1'%20r%3D'0.85'%20opacity%3D'0.42'%2F%3E%3Ccircle%20cx%3D'260.1'%20cy%3D'484.8'%20r%3D'0.50'%20opacity%3D'0.26'%2F%3E%3Ccircle%20cx%3D'380.2'%20cy%3D'137.5'%20r%3D'1.03'%20opacity%3D'0.16'%2F%3E%3Ccircle%20cx%3D'90.8'%20cy%3D'32.0'%20r%3D'0.70'%20opacity%3D'0.19'%2F%3E%3Ccircle%20cx%3D'390.5'%20cy%3D'117.3'%20r%3D'0.76'%20opacity%3D'0.26'%2F%3E%3Ccircle%20cx%3D'163.1'%20cy%3D'482.8'%20r%3D'1.13'%20opacity%3D'0.22'%2F%3E%3Ccircle%20cx%3D'496.4'%20cy%3D'349.2'%20r%3D'0.82'%20opacity%3D'0.46'%2F%3E%3Ccircle%20cx%3D'120.4'%20cy%3D'134.0'%20r%3D'0.77'%20opacity%3D'0.39'%2F%3E%3Ccircle%20cx%3D'204.7'%20cy%3D'526.9'%20r%3D'0.93'%20opacity%3D'0.40'%2F%3E%3Ccircle%20cx%3D'344.6'%20cy%3D'460.3'%20r%3D'0.95'%20opacity%3D'0.21'%2F%3E%3Ccircle%20cx%3D'234.1'%20cy%3D'207.8'%20r%3D'0.55'%20opacity%3D'0.47'%2F%3E%3Ccircle%20cx%3D'517.0'%20cy%3D'396.1'%20r%3D'0.67'%20opacity%3D'0.23'%2F%3E%3Ccircle%20cx%3D'374.2'%20cy%3D'464.6'%20r%3D'1.05'%20opacity%3D'0.42'%2F%3E%3Ccircle%20cx%3D'516.4'%20cy%3D'255.9'%20r%3D'0.49'%20opacity%3D'0.37'%2F%3E%3Ccircle%20cx%3D'122.8'%20cy%3D'174.0'%20r%3D'0.63'%20opacity%3D'0.34'%2F%3E%3Ccircle%20cx%3D'134.3'%20cy%3D'291.6'%20r%3D'0.79'%20opacity%3D'0.43'%2F%3E%3Ccircle%20cx%3D'340.0'%20cy%3D'143.0'%20r%3D'1.02'%20opacity%3D'0.34'%2F%3E%3Ccircle%20cx%3D'248.2'%20cy%3D'487.0'%20r%3D'0.56'%20opacity%3D'0.25'%2F%3E%3Ccircle%20cx%3D'199.6'%20cy%3D'72.2'%20r%3D'0.44'%20opacity%3D'0.46'%2F%3E%3Ccircle%20cx%3D'172.3'%20cy%3D'391.1'%20r%3D'0.94'%20opacity%3D'0.30'%2F%3E%3Ccircle%20cx%3D'439.1'%20cy%3D'357.0'%20r%3D'0.83'%20opacity%3D'0.47'%2F%3E%3Ccircle%20cx%3D'425.1'%20cy%3D'187.1'%20r%3D'0.53'%20opacity%3D'0.43'%2F%3E%3Ccircle%20cx%3D'145.9'%20cy%3D'326.8'%20r%3D'0.54'%20opacity%3D'0.18'%2F%3E%3Ccircle%20cx%3D'355.3'%20cy%3D'0.4'%20r%3D'1.01'%20opacity%3D'0.49'%2F%3E%3Ccircle%20cx%3D'281.9'%20cy%3D'120.6'%20r%3D'0.42'%20opacity%3D'0.27'%2F%3E%3Ccircle%20cx%3D'304.7'%20cy%3D'443.3'%20r%3D'0.56'%20opacity%3D'0.23'%2F%3E%3Ccircle%20cx%3D'305.4'%20cy%3D'200.8'%20r%3D'0.99'%20opacity%3D'0.21'%2F%3E%3Ccircle%20cx%3D'388.9'%20cy%3D'197.6'%20r%3D'0.79'%20opacity%3D'0.31'%2F%3E%3Ccircle%20cx%3D'209.9'%20cy%3D'304.5'%20r%3D'1.08'%20opacity%3D'0.22'%2F%3E%3Ccircle%20cx%3D'295.1'%20cy%3D'234.1'%20r%3D'0.67'%20opacity%3D'0.41'%2F%3E%3Ccircle%20cx%3D'501.4'%20cy%3D'232.3'%20r%3D'1.12'%20opacity%3D'0.27'%2F%3E%3Ccircle%20cx%3D'97.9'%20cy%3D'270.7'%20r%3D'0.68'%20opacity%3D'0.39'%2F%3E%3Ccircle%20cx%3D'112.6'%20cy%3D'74.1'%20r%3D'0.59'%20opacity%3D'0.31'%2F%3E%3Ccircle%20cx%3D'332.1'%20cy%3D'66.7'%20r%3D'0.55'%20opacity%3D'0.50'%2F%3E%3Ccircle%20cx%3D'174.4'%20cy%3D'472.9'%20r%3D'1.05'%20opacity%3D'0.39'%2F%3E%3Ccircle%20cx%3D'443.5'%20cy%3D'155.4'%20r%3D'0.67'%20opacity%3D'0.46'%2F%3E%3Ccircle%20cx%3D'445.7'%20cy%3D'526.2'%20r%3D'0.96'%20opacity%3D'0.23'%2F%3E%3Ccircle%20cx%3D'456.7'%20cy%3D'214.3'%20r%3D'1.08'%20opacity%3D'0.45'%2F%3E%3Ccircle%20cx%3D'279.6'%20cy%3D'524.5'%20r%3D'0.71'%20opacity%3D'0.41'%2F%3E%3Ccircle%20cx%3D'141.0'%20cy%3D'472.1'%20r%3D'1.04'%20opacity%3D'0.22'%2F%3E%3C%2Fg%3E%3Cg%20fill%3D'none'%20stroke%3D'%23a4bddf'%20stroke-width%3D'.7'%20opacity%3D'.15'%3E%3Cpath%20d%3D'M150%20140l38-23%2025%2039%2042-12M350%20415l32-34%2040%2015%2018-43'%2F%3E%3C%2Fg%3E%3Cg%20fill%3D'%23d9e5f6'%20opacity%3D'.45'%3E%3Ccircle%20cx%3D'150'%20cy%3D'140'%20r%3D'1.5'%2F%3E%3Ccircle%20cx%3D'188'%20cy%3D'117'%20r%3D'1.8'%2F%3E%3Ccircle%20cx%3D'213'%20cy%3D'156'%20r%3D'1.2'%2F%3E%3Ccircle%20cx%3D'255'%20cy%3D'144'%20r%3D'1.4'%2F%3E%3Ccircle%20cx%3D'350'%20cy%3D'415'%20r%3D'1.4'%2F%3E%3Ccircle%20cx%3D'382'%20cy%3D'381'%20r%3D'1.7'%2F%3E%3Ccircle%20cx%3D'422'%20cy%3D'396'%20r%3D'1.2'%2F%3E%3Ccircle%20cx%3D'440'%20cy%3D'353'%20r%3D'1.5'%2F%3E%3C%2Fg%3E%3C%2Fsvg%3E")}
+.app .rail,.app .reader,.learning-shell #learnMain,.learning-shell #learnNav,.learn-unit-outline,.cosmic-panel,.lab-shell .reg-calculation.cosmic-panel,.study-guide.cosmic-panel,.lab-explanation.cosmic-panel,.study-references.cosmic-panel,.experience-view-options,.lab-event,.lab-catalog,.lab-license{background-image:var(--surface-stars),var(--surface-dust),linear-gradient(90deg,#08101a59,#091320b0 24%,#091320b0 76%,#08101a59),var(--galactic-atlas);background-size:100% auto,600px 600px,100% 100%,100% auto;background-position:top center,center top,center,top center;background-repeat:repeat-y,repeat,no-repeat,repeat-y}
+
+/* Linked sample and parameter views for the first regression lesson. */
+.reg-fit-preview[hidden], .reg-step-result[hidden], .reg-compare-switch {
+  display: none;
+}
+
+.lab-shell[data-experiment=regression] .lab-visual {
+  position: relative;
+  isolation: isolate;
+  background-color: #0a111c;
+}
+
+.lab-shell[data-experiment=regression] .reg-compare {
+  display: grid;
+  grid-template-columns: minmax(0, 1fr) minmax(0, 1.15fr);
+}
+
+.reg-fit-preview {
+  display: grid;
+  grid-template-rows: auto minmax(0, 1fr) auto;
+  min-width: 0;
+  min-height: 0;
+  padding: 12px 10px 8px;
+  background-color: #0b1422;
+  border-right: 1px solid #43556b;
+}
+
+.reg-fit-preview h2 {
+  margin: 0 0 5px 6px;
+  font-size: 15px;
+  color: #e1eaf4;
+}
+
+#regFitPreview {
+  display: block;
+  width: 100%;
+  height: 100%;
+  min-height: 0;
+}
+
+.reg-fit-preview p {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 4px 14px;
+  margin: 6px 6px 0;
+  font-size: 12px;
+  color: #c3cedd;
+}
+
+.reg-fit-preview p span:first-child { color: #a5d9c6; }
+.reg-fit-preview p span:nth-child(2) { color: #ffe1a2; }
+
+.stellar-workbench {
+  position: absolute;
+  inset: 0;
+  width: 100%;
+  height: 100%;
+  z-index: 3;
+  pointer-events: none;
+  opacity: .62;
+}
+
+.reg-fit-preview.cosmic-panel {
+  background-image: var(--surface-stars), radial-gradient(ellipse at 50% 53%, #0a1423e6 15%, #0a1423ac 65%, #0a142342), var(--galactic-atlas);
+  background-size: 100% auto, 100% 100%, cover;
+  background-position: center;
+}
+
+.lab-shell[data-experiment=regression] .lab-visual > .cosmic-panel,
+.lab-shell[data-experiment=regression] .experience-view-menu {
+  background-size: 100% auto, 600px 600px, 100% 100%, cover;
+}
+
+.reg-step-result {
+  padding: 10px 16px 12px;
+  background-color: #101a29;
+  border-block: 1px solid #43556b;
+}
+.reg-step-result p { margin: 0 0 6px; font-size: 14px; color: #e1eaf4; }
+.reg-step-result dl { display: grid; grid-template-columns: repeat(3, minmax(0, 1fr)); gap: 8px; margin: 0; }
+.reg-step-result dt { color: #b6c6d8; font-size: 12px; }
+.reg-step-result dd { margin: 3px 0 0; color: #ffe1a2; font-size: 15px; font-variant-numeric: tabular-nums; overflow-wrap: anywhere; }
+
+.lab-shell[data-experiment=regression] .lab-plot-wrap {
+  height: clamp(310px, 44vh, 510px);
+}
+.lab-shell[data-experiment=regression].experience-focused .lab-plot-wrap { height: 61dvh; }
+.lab-shell[data-experiment=regression].experience-focused .reg-step-result dd { font-size: clamp(15px, 1.5vw, 22px); }
+
+@media (max-width: 720px) {
+  .lab-shell[data-experiment=regression] .lab-intro { margin: 0 0 8px; }
+  .lab-shell[data-experiment=regression] .lab-mobile-jump { min-height: 0; padding-block: 0; margin-bottom: 8px; }
+  .lab-shell[data-experiment=regression] .lab-mobile-jump button { min-height: 38px; }
+  .lab-shell[data-experiment=regression] .lab-visual { display: flex; flex-direction: column; }
+  .lab-shell[data-experiment=regression] .reg-compare-switch {
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    gap: 6px;
+    padding: 6px 8px;
+    order: -5;
+  }
+  .reg-compare-switch button {
+    min-height: 40px;
+    color: #dce8f5;
+    background: #182636;
+    border: 1px solid #43556b;
+    border-radius: 5px;
+  }
+  .reg-compare-switch button[aria-pressed=true] {
+    color: #ffe1a2;
+    border-color: #e5bd7c;
+  }
+  .lab-shell[data-experiment=regression] .reg-compare {
+    display: block;
+    order: -4;
+  }
+  .lab-shell[data-experiment=regression] .lab-plot-wrap,
+  .lab-shell[data-experiment=regression] .reg-fit-preview {
+    height: clamp(165px, 28dvh, 280px);
+    border-right: 0;
+  }
+  .lab-shell[data-experiment=regression][data-reg-view=fit] .lab-plot-wrap,
+  .lab-shell[data-experiment=regression][data-reg-view=fit] #labTerrainScale,
+  .lab-shell[data-experiment=regression][data-reg-view=terrain] .reg-fit-preview {
+    display: none;
+  }
+  .lab-shell[data-experiment=regression] .study-transport { order: -3; padding: 6px 8px; }
+  .lab-shell[data-experiment=regression] .study-live { display: none; }
+  .reg-step-result { order: -2; padding: 8px; }
+  .reg-step-result dd { font-size: 13px; }
+  .lab-shell[data-experiment=regression] .lab-experiment-caption { order: -1; }
+}
+
+
+@media (max-width: 720px) {
+  .lab-shell[data-experiment=regression] .lab-work > .lab-mobile-jump { position: static; margin: 8px 0 0; }
+}
+@media (max-width: 360px) {
+  .lab-shell[data-experiment=regression] .lab-plot-wrap,
+  .lab-shell[data-experiment=regression] .reg-fit-preview { height: clamp(155px, 25dvh, 200px); }
+  .lab-shell[data-experiment=regression] .lab-data-label { margin-top: 3px; }
+}
+@media (max-width: 360px) {
+  .lab-shell[data-experiment=regression] .lab-header { gap: 4px; padding: 6px 8px; }
+  .lab-shell[data-experiment=regression] .lab-header button {
+    flex: 1 1 0;
+    min-width: 0;
+    min-height: 40px;
+    padding-inline: 2px;
+    white-space: nowrap;
+    font-size: 11px !important;
+  }
+  .lab-shell[data-experiment=regression] .lab-header #labBack { flex-grow: 1.5; }
+  .lab-shell[data-experiment=regression] .lab-body { padding-top: 7px; }
+  .lab-shell[data-experiment=regression] .lab-question { line-height: 1.5; }
+  .lab-shell[data-experiment=regression] .reg-fit-preview { padding-block: 6px 4px; }
+  .lab-shell[data-experiment=regression] .reg-fit-preview h2 { margin-bottom: 2px; }
+}
+
+/* Fill the regression studio and its plot interiors with the same nebula. */
+#regressionStudio {
+  --reg-nebula: linear-gradient(120deg, #0811219e, #0b122d77 46%, #081121a6), var(--experience-sky);
+  position: relative;
+  isolation: isolate;
+  background: var(--reg-nebula) center / cover;
+}
+#regressionStudio .cosmic-panel,
+#regressionStudio canvas:is(#regSamples, #regContours, #regLossHistory) {
+  background-image: var(--surface-dust), var(--reg-nebula);
+  background-size: 540px 540px, 100% 100%, cover;
+  background-repeat: repeat, no-repeat, no-repeat;
+  background-position: center;
+}
+#regressionStudio .reg-pane:nth-child(2) {
+  background-position: center, center, 65% center;
+}
+#regressionStudio canvas:is(#regSamples, #regContours, #regLossHistory) {
+  background-position: center, center, right center;
+  border: 1px solid #7b92ac61;
+  border-radius: 6px;
+}
+#regressionStudio :is(.reg-point-inputs input, .reg-point-inputs select, #regStability) {
+  background: linear-gradient(#101e33cb, #101e33cb), var(--experience-sky) right center / cover;
+}

@@ -1,0 +1,18 @@
+/* 沿用原星云阅读板；所有选择器限定新增实验。 */
+.topic-lab{color:var(--text,#e4e9f3);background:var(--panel,#0b1323);border:1px solid var(--line,#8298bc59);border-radius:12px;padding:clamp(16px,3vw,28px);margin-block:18px;line-height:1.8;min-width:0;position:relative;overflow:hidden;isolation:isolate}
+.topic-lab::before{content:"";position:absolute;inset:0;z-index:-1;background:var(--galactic-atlas,none) center/cover;opacity:.13;pointer-events:none}
+.topic-lab h3{font:inherit;font-size:clamp(19px,3vw,24px);font-weight:650;margin:0 0 12px;color:var(--text,#eef1fb);line-height:1.4}
+.topic-lab p{margin:12px 0;overflow-wrap:anywhere}.topic-lab .topic-kicker{font-size:12px;color:var(--muted,#b2bfd5);margin:0 0 8px;letter-spacing:.06em}
+.topic-lab details{border-block:1px solid #8da4cb3b;padding-block:10px}.topic-lab summary{cursor:pointer;color:var(--accent,#d8b77c);min-height:36px;align-content:center}
+.topic-lab .topic-steps{display:flex;gap:10px;padding:14px 0 14px 26px;margin:12px 0;flex-wrap:wrap}.topic-lab .topic-steps li{flex:1 1 140px;padding-inline-end:14px;color:var(--muted,#b2bfd5)}
+.topic-lab .topic-controls{display:flex;gap:18px;flex-wrap:wrap;margin-block:16px}.topic-lab label{display:block;flex:1 1 210px;font-size:14px}.topic-lab output{float:right;font-variant-numeric:tabular-nums;color:var(--accent,#d8b77c)}
+.topic-lab input[type=range]{display:block;width:100%;min-height:44px;margin:3px 0;accent-color:var(--accent,#d8b77c);cursor:pointer}
+.topic-lab fieldset{border:0;border-top:1px solid #8da4cb3b;padding:16px 0 8px;margin:0;min-width:0}.topic-lab legend{padding:0 8px 0 0;color:var(--text,#e4e9f3);font-size:14px}
+.topic-lab button{font:inherit;font-size:14px;line-height:1.5;color:var(--text,#e4e9f3);background:#101e32;border:1px solid #94aac855;border-radius:7px;min-height:44px;padding:9px 14px;cursor:pointer;white-space:normal;text-align:left}
+.topic-lab .topic-choice{margin:4px 7px 4px 0}.topic-lab button:hover{border-color:var(--accent,#d8b77c)}.topic-lab button[aria-pressed=true]{border-color:var(--accent,#d8b77c);background:#3b3020;color:#ffdf9e}
+.topic-lab .topic-actions{display:flex;gap:10px;flex-wrap:wrap;margin-block:12px}.topic-lab [data-verify]{background:#29465b;border-color:#7cb0c4;color:#f3f9ff}
+.topic-lab :focus-visible{outline:2px solid #f0d294;outline-offset:4px}.topic-lab .topic-status{font-size:14px;color:var(--muted,#b2bfd5);min-height:1.8em}
+.topic-lab .topic-result{border-top:1px solid #94aac855;padding-top:12px}.topic-lab [hidden]{display:none!important}.topic-lab .topic-result b{font-variant-numeric:tabular-nums;color:#ffdf9e}
+.topic-lab .topic-table-wrap{overflow-x:auto;margin-block:14px;max-width:100%;overscroll-behavior-inline:contain}.topic-lab table{border-collapse:collapse;width:100%;font-size:13px;font-variant-numeric:tabular-nums;text-align:left}.topic-lab th,.topic-lab td{border-bottom:1px solid #94aac833;padding:9px 10px;white-space:nowrap}.topic-lab th{font-weight:550;color:var(--muted,#b2bfd5)}
+.topic-lab .topic-formula{font-size:13px;color:#d5dcea;overflow-wrap:anywhere}.topic-lab .topic-limit{font-size:12px;color:var(--muted,#b2bfd5);border-top:1px solid #94aac833;padding-top:12px}.topic-lab .topic-curve{width:100%;max-width:520px;max-height:330px;display:block;margin:auto;color:#b9c8df}
+@media(max-width:600px){.topic-lab{padding:16px 12px}.topic-lab .topic-steps{display:block}.topic-lab .topic-steps li{padding:4px 0}.topic-lab .topic-choice{display:block;width:100%;margin:8px 0}.topic-lab .topic-actions button{flex:1}.topic-lab th,.topic-lab td{padding:8px}.topic-lab table{font-size:12px}}

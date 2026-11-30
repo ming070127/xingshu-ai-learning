@@ -1,0 +1,50 @@
+/* 星空观测台：紫晶工作区、冷光图形、浅色计算手稿。 */
+:root{--obs-line:#ffffff20;--obs-violet:#cab9ff;--obs-cyan:#95eced;--obs-paper:#f4f1fb;--obs-ink:#292941}
+.lab-shell{border-color:#8b82b44d;background:#121127}
+.lab-header{background:linear-gradient(110deg,#211c39f5,#191a32f5 60%,#19303df0);border-color:var(--obs-line)}
+.experience-picker{background:linear-gradient(105deg,#262039ed,#151e32e8);border-color:var(--obs-line)}
+.lab-body{background:linear-gradient(120deg,#1711266b,#14182f40 55%,#102a3f38),var(--experience-sky) center/cover fixed}
+.lab-header button,.experience-picker select{background:#ffffff0c;border-color:#ffffff26;color:#eeebff}
+.lab-header button:hover,.experience-picker select:focus{background:#ffffff18}
+.lab-header select option,.experience-picker select option,.lab-settings select option{background:#24223c}
+.lab-question{color:#f4efff;text-shadow:0 2px 8px #0c1128}.lab-data-label{background:#2e284bd9;color:#e2d8fa}
+.lab-visual{background:linear-gradient(145deg,#242039eb,#181e33ef 60%,#12323cde);border-color:#ffffff26;box-shadow:0 20px 50px -24px #000b}
+.study-transport{background:linear-gradient(100deg,#36304c,#273449);border-color:#ffffff1f}
+.study-transport .lab-actions button{background:#ffffff0b;border-color:#ffffff2d;color:#ece8ff;border-radius:9px;white-space:nowrap;min-width:80px}
+.study-transport .lab-actions .primary{background:#c8baff;color:#241b41;font-weight:600;border:0}
+.study-transport .lab-actions .primary:hover{background:#dbd1ff}.study-live{color:#ded8f0}
+.lab-chart-header{background:transparent}.lab-chart-header strong{color:#d1c9e6}.experience-process p{color:#ccc5df}
+.experience-view-menu{border-color:#ffffff1b}.experience-view-menu>summary{color:#d3cbe5}.experience-view-menu>summary::after{color:#b7b4f8}
+.lab-plot-wrap,.lab-shell[data-experiment=regression] .lab-plot-wrap{height:clamp(380px,51vh,590px);background:radial-gradient(ellipse at 64% 26%,#69609e23,transparent 56%),radial-gradient(ellipse at 24% 80%,#32b8c320,transparent 60%),linear-gradient(145deg,#1b192f,#151b31 55%,#102635);border:0}
+.lab-scene-note{background:linear-gradient(100deg,#26253be8,#1a2c3ee8);border-color:#ffffff15;color:#c9c3df}
+.lab-legend{background:#181b31bf;border-color:#ffffff1d;color:#dbd6ea}.lab-event{background:linear-gradient(100deg,#262038a8,#182d3b8a);border-color:#ffffff14}
+.lab-settings{background:linear-gradient(150deg,#39304deb,#24223ce8 55%,#193541e8);box-shadow:0 16px 40px -24px #000c;color:#ece5f6}
+.lab-settings h2{color:#f3edff}.lab-settings .lab-hint,.lab-settings .lab-note{color:#cfc4de}.lab-control-top{color:#e6def1}.lab-control output{color:#b3f2ed}
+.lab-control select{background:#1c2038a8;border-color:#b7a4d549;color:#f2eafd}.study-advanced,.study-result-details{border-color:#e6d3ff27}.study-advanced>summary,.study-result-details>summary{color:#e6ddf6}
+.study-reading{background:linear-gradient(125deg,#27213cee,#20283bed 65%,#18333de8);box-shadow:0 20px 50px -32px #000c}
+.study-reading h2{color:#f5efff}.study-guide .study-plain{color:#f0e7fb}.study-guide p,.study-references p{color:#d4cce3}.study-source{border-color:#ffffff20}
+.study-guide-title span,.study-guide summary,.study-source a{color:#b5eee7}
+.reg-studio-head{background:linear-gradient(100deg,#38304d94,#263d4b80);border-top:1px solid #ffffff24}.reg-pane h3{color:#e8def8}
+.reg-pane p,.reg-studio-head>span{color:#cfc4df}.reg-pane canvas{background:#171c30;border-color:#8b7fa54d;border-radius:12px}
+.reg-timeline{background:linear-gradient(135deg,#2b2443b0,#1a3943a6);border-color:#ffffff24}
+.reg-timeline h3{color:#f2ebff}.reg-timeline p{color:#d3c9e6}
+/* 计算区域换为手稿式浅底，形成明确的色彩和阅读层次。 */
+.lab-shell .reg-calculation{background:radial-gradient(ellipse at 100% 0,#dbe7f9a3,transparent 65%),linear-gradient(120deg,#f6f2fc,#eceaf8 65%,#e8f3f5);color:var(--obs-ink);padding:28px 30px;border-top:0}
+.reg-calculation h3{color:#302c4a;font-size:19px}.reg-calculation-heading{padding-bottom:18px;border-bottom:1px solid #5c527a24;align-items:center}
+.reg-calculation #regMicro{background:#514475;border:0;color:#fff;border-radius:9px;padding:10px 16px;min-height:42px}
+.reg-calculation #regMicro:hover{background:#66598c}
+.reg-calculation .reg-steps{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:10px;padding:0;margin:24px 0;list-style:none;counter-reset:phase}
+.reg-calculation .reg-steps li{display:flex;align-items:center;gap:9px;background:transparent;border:0;border-bottom:2px solid #675d7f26;border-radius:0;color:#7b718d;padding:10px 3px 14px;counter-increment:phase}
+.reg-calculation .reg-steps li::before{content:counter(phase);display:grid;place-items:center;flex:0 0 25px;height:25px;border-radius:50%;background:#e0daed;color:#70607e;font-size:12px;font-weight:600}
+.reg-calculation .reg-steps li.active{color:#48366d;background:transparent;border-bottom-color:#8271ae;font-weight:600}.reg-calculation .reg-steps li.active::before{background:#78649d;color:#fff}
+.reg-calculation #regCalculation dl{display:grid;grid-template-columns:1fr 1fr;column-gap:36px;row-gap:4px;margin:0}
+.reg-calculation #regCalculation dl>div{padding:16px 0 18px;border-color:#64597429;background:transparent}
+.reg-calculation #regCalculation dt{font-size:13px;color:#736783}.reg-calculation #regCalculation dd{margin:8px 0 0;font:600 15px/1.8 Consolas,"Microsoft YaHei UI",monospace;color:#2d324b;overflow-wrap:anywhere}
+.reg-calculation #regCalculation>p{font-size:13px;color:#6c617b;padding-top:12px}.reg-calculation #regStability{color:#405967;background:#95c5d22b;border:1px solid #5d9cad24;border-radius:10px;padding:14px 18px;font-size:13px}
+.reg-calculation details{border-color:#7c6b9633}.reg-calculation details summary{color:#65527e;font-weight:500}.reg-calculation details p{color:#5c536c;font-size:13px}.reg-calculation a{color:#5c4384}
+.reg-calculation ::selection{background:#d6c6ee;color:#302141}
+.lab-terrain-scale{display:flex;align-items:center;justify-content:center;gap:10px;padding:10px 18px;background:#171d31b0;border-top:1px solid #ffffff12;color:#d2cbea;font-size:11px}
+.lab-terrain-scale i{width:130px;height:5px;border-radius:3px;background:linear-gradient(90deg,#63dfcf,#61c5e4,#6999e9,#a18be5,#d1a6e3)}
+.lab-terrain-scale small{color:#aca7c4;font-size:10px;margin-left:6px}
+@media(max-width:720px){.lab-visual .lab-plot-wrap,.lab-shell[data-experiment=regression] .lab-plot-wrap{height:390px}.lab-shell .reg-calculation{padding:22px 16px}.reg-calculation-heading{display:block}.reg-calculation #regMicro{margin-top:12px}.reg-calculation .reg-steps{gap:6px;margin:20px 0}.reg-calculation .reg-steps li{gap:5px;display:block;line-height:1.6;font-size:12px}.reg-calculation .reg-steps li::before{margin-bottom:8px;width:25px}.reg-calculation #regCalculation dl{grid-template-columns:1fr}.reg-calculation #regCalculation dd{font-size:14px}.study-transport .lab-actions button{min-width:0;white-space:normal}.lab-settings{background:linear-gradient(150deg,#39304df5,#22243cf0 60%,#193541f0)}}
+@media(max-width:720px){.lab-terrain-scale{flex-wrap:wrap;padding:10px;font-size:11px;gap:7px}.lab-terrain-scale small{width:100%;text-align:center;margin:0}.lab-terrain-scale i{width:100px}}
